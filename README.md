@@ -29,7 +29,9 @@ The runtime is the official [TEP-Rust WebAssembly deployment](https://github.com
 
 ## Next milestone
 
-Publish a full-plant process flow diagram and a detailed reactor cooling P&ID, plus a tag register and control narrative for that loop. Stable identifiers should let a user follow a plotted signal to an instrument, its equipment, the loop, and the event that affected it. Validate these links automatically before expanding to other loops, scenarios, document types, or plants.
+The [reactor cooling plant records](plant/README.md) map the published signals to equipment, tagged instruments, streams, and the two controllers in the cascade. Run `node validate-plant.mjs` to check those links against the dataset.
+
+Next, use the record IDs in a full-plant process flow diagram, one detailed reactor cooling P&ID, and a short control narrative.
 
 ## License
 

@@ -1,0 +1,300 @@
+{
+  "schema_version": "0.1.0",
+  "plant_id": "tep",
+  "scope": "Reactor cooling-water circuit and temperature-control cascade",
+  "simulator_revision": "62388b06d0be28b12495d7f9718460542066eae9",
+  "sources": {
+    "downs-vogel-fig1": {
+      "kind": "original_tep",
+      "locator": "Downs and Vogel (1993), Figure 1 and Table 1",
+      "url": "https://doi.org/10.1016/0098-1354%2893%2980018-I"
+    },
+    "tep-rust-controllers": {
+      "kind": "pinned_simulator",
+      "locator": "CONTRL10 and CONTRL18 presets",
+      "url": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-control/src/lib.rs#L336-L463"
+    },
+    "tep-rust-variables": {
+      "kind": "pinned_simulator",
+      "locator": "Measurement, manipulated variable and state tables",
+      "url": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-core/src/variables.rs"
+    },
+    "tep-rust-cooling-flow": {
+      "kind": "pinned_simulator",
+      "locator": "Reactor cooling-water flow computed from valve travel",
+      "url": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-core/src/flows.rs#L288-L291"
+    },
+    "tep-rust-cooling-inlet": {
+      "kind": "pinned_simulator",
+      "locator": "CoolantInlet.reactor, Fortran TCWR",
+      "url": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-core/src/balances.rs#L271-L280"
+    },
+    "tep-rust-fault-04": {
+      "kind": "pinned_simulator",
+      "locator": "IDV(4), 5 °C inlet temperature step",
+      "url": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-core/src/fault.rs#L126-L135"
+    },
+    "tep-twin-tagging": {
+      "kind": "tep_twin_extension",
+      "locator": "TEP Twin tags, utility boundary IDs, stream segment IDs and record identifiers"
+    }
+  },
+  "equipment": [
+    {
+      "id": "tep.equipment.reactor",
+      "label": "Reactor",
+      "kind": "reactor",
+      "tag": "R-101",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "tep.boundary.cooling-water-supply",
+      "label": "Cooling water supply",
+      "kind": "utility_supply",
+      "designator": "CWS",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    },
+    {
+      "id": "tep.boundary.cooling-water-return",
+      "label": "Cooling water return",
+      "kind": "utility_return",
+      "designator": "CWR",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "tep.stream.reactor-cw-supply",
+      "label": "Cooling water supply to the reactor cooling bundle",
+      "service": "cooling_water",
+      "from": "tep.boundary.cooling-water-supply",
+      "to": "tep.equipment.reactor",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    },
+    {
+      "id": "tep.stream.reactor-cw-outlet",
+      "label": "Reactor cooling bundle outlet to the valve",
+      "service": "cooling_water",
+      "from": "tep.equipment.reactor",
+      "to": "tep.instrument.reactor-cw-valve",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    },
+    {
+      "id": "tep.stream.reactor-cw-return",
+      "label": "Cooling water downstream of the valve",
+      "service": "cooling_water",
+      "from": "tep.instrument.reactor-cw-valve",
+      "to": "tep.boundary.cooling-water-return",
+      "source_refs": [
+        "downs-vogel-fig1"
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "id": "tep.instrument.reactor-temperature",
+      "label": "Reactor temperature transmitter",
+      "kind": "temperature_transmitter",
+      "tag": "TT-101",
+      "mounted_on": "tep.equipment.reactor",
+      "source_refs": [
+        "downs-vogel-fig1",
+        "tep-rust-variables"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-cw-outlet-temperature",
+      "label": "Cooling-water outlet temperature transmitter",
+      "kind": "temperature_transmitter",
+      "tag": "TT-102",
+      "mounted_on": "tep.stream.reactor-cw-outlet",
+      "source_refs": [
+        "downs-vogel-fig1",
+        "tep-rust-variables"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-temperature-controller",
+      "label": "Reactor temperature controller",
+      "kind": "temperature_controller",
+      "tag": "TIC-101",
+      "source_refs": [
+        "tep-rust-controllers"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "label": "Cooling-water outlet temperature controller",
+      "kind": "temperature_controller",
+      "tag": "TIC-102",
+      "source_refs": [
+        "tep-rust-controllers"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-cw-valve",
+      "label": "Reactor cooling-water return valve",
+      "kind": "control_valve",
+      "tag": "TCV-102",
+      "source_refs": [
+        "downs-vogel-fig1",
+        "tep-rust-controllers"
+      ]
+    }
+  ],
+  "loops": [
+    {
+      "id": "tep.loop.reactor-temperature",
+      "label": "Reactor temperature outer loop",
+      "simulator_controller": "CONTRL18",
+      "controlled_equipment": "tep.equipment.reactor",
+      "controller": "tep.instrument.reactor-temperature-controller",
+      "input_signal": "tep.signal.xmeas-09",
+      "output_signal": "tep.signal.reactor-cw-outlet-temperature-setpoint",
+      "source_refs": [
+        "tep-rust-controllers"
+      ]
+    },
+    {
+      "id": "tep.loop.reactor-cw-outlet-temperature",
+      "label": "Cooling-water outlet temperature inner loop",
+      "simulator_controller": "CONTRL10",
+      "controlled_equipment": "tep.equipment.reactor",
+      "controller": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "input_signal": "tep.signal.xmeas-21",
+      "setpoint_signal": "tep.signal.reactor-cw-outlet-temperature-setpoint",
+      "output_signal": "tep.signal.xmv-10",
+      "final_element": "tep.instrument.reactor-cw-valve",
+      "source_refs": [
+        "tep-rust-controllers"
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "id": "tep.signal.xmeas-09",
+      "label": "Reactor temperature",
+      "kind": "measurement",
+      "quantity": "temperature",
+      "unit": "Deg C",
+      "model_ref": "XMEAS(9)",
+      "csv_column": "XMEAS_9_reactor_temperature",
+      "producer": "tep.instrument.reactor-temperature",
+      "consumer": "tep.instrument.reactor-temperature-controller",
+      "about": "tep.equipment.reactor",
+      "source_refs": [
+        "tep-rust-variables"
+      ]
+    },
+    {
+      "id": "tep.signal.xmeas-21",
+      "label": "Reactor cooling-water outlet temperature",
+      "kind": "measurement",
+      "quantity": "temperature",
+      "unit": "Deg C",
+      "model_ref": "XMEAS(21)",
+      "csv_column": "XMEAS_21_reactor_cw_outlet",
+      "producer": "tep.instrument.reactor-cw-outlet-temperature",
+      "consumer": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "about": "tep.stream.reactor-cw-outlet",
+      "source_refs": [
+        "tep-rust-variables"
+      ]
+    },
+    {
+      "id": "tep.signal.xmv-10",
+      "label": "Reactor cooling-water valve command",
+      "kind": "command",
+      "quantity": "commanded_valve_travel",
+      "unit": "%",
+      "model_ref": "XMV(10)",
+      "csv_column": "XMV_10_reactor_cw_flow",
+      "producer": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "consumer": "tep.instrument.reactor-cw-valve",
+      "about": "tep.instrument.reactor-cw-valve",
+      "source_refs": [
+        "tep-rust-variables",
+        "tep-rust-controllers"
+      ]
+    },
+    {
+      "id": "tep.signal.reactor-cw-outlet-temperature-setpoint",
+      "label": "Cooling-water outlet temperature setpoint",
+      "kind": "setpoint",
+      "quantity": "temperature",
+      "unit": "Deg C",
+      "model_ref": "CONTRL10 setpoint",
+      "csv_column": null,
+      "producer": "tep.instrument.reactor-temperature-controller",
+      "consumer": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "about": "tep.stream.reactor-cw-outlet",
+      "source_refs": [
+        "tep-rust-controllers"
+      ]
+    },
+    {
+      "id": "tep.signal.reactor-cw-valve-position",
+      "label": "Simulated reactor cooling-water valve position",
+      "kind": "model_value",
+      "quantity": "simulated_valve_travel",
+      "unit": "%",
+      "model_ref": "VPOS(10)",
+      "csv_column": null,
+      "about": "tep.instrument.reactor-cw-valve",
+      "source_refs": [
+        "tep-rust-variables",
+        "tep-rust-cooling-flow"
+      ]
+    },
+    {
+      "id": "tep.signal.reactor-cw-flow",
+      "label": "Simulated reactor cooling-water flow",
+      "kind": "model_value",
+      "quantity": "flow",
+      "unit": null,
+      "model_ref": "FWR",
+      "csv_column": null,
+      "about": "tep.stream.reactor-cw-outlet",
+      "source_refs": [
+        "tep-rust-cooling-flow"
+      ]
+    },
+    {
+      "id": "tep.signal.reactor-cw-inlet-temperature",
+      "label": "Simulated reactor cooling-water inlet temperature",
+      "kind": "model_value",
+      "quantity": "temperature",
+      "unit": "Deg C",
+      "model_ref": "TCWR",
+      "csv_column": null,
+      "about": "tep.stream.reactor-cw-supply",
+      "source_refs": [
+        "tep-rust-cooling-inlet",
+        "tep-rust-fault-04"
+      ]
+    }
+  ],
+  "disturbances": [
+    {
+      "id": "tep.disturbance.idv-04",
+      "label": "Reactor cooling-water inlet temperature step",
+      "idv": 4,
+      "target_signal": "tep.signal.reactor-cw-inlet-temperature",
+      "source_refs": [
+        "tep-rust-fault-04"
+      ]
+    }
+  ]
+}
