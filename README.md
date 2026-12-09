@@ -1,0 +1,36 @@
+# TEP Twin
+
+TEP Twin starts with the Tennessee Eastman Process (TEP) and aims to turn it into a coherent, reusable reference plant for research and experimentation. The long-term goal is an open dataset standard for linking process models, equipment, instruments, P&IDs, control narratives, alarms, operating records, and benchmark labels. TEP is the first reference implementation. The data model should eventually support other plants.
+
+## v0.1 work in progress
+
+The first milestone is a matched pair of closed-loop runs under the same operating configuration and random seed. Both cover 24 hours, with a one-second Euler integration step and one recorded sample every three minutes. Each CSV contains 480 samples across 41 measured and 12 manipulated variables, plus the simulator time column.
+
+| Run | Contents |
+| --- | --- |
+| [Normal operation](data/normal.csv) | No injected disturbances |
+| [Reactor cooling disturbance](data/reactor-cooling-disturbance.csv) | A 5 °C step in reactor cooling-water inlet temperature, TEP disturbance IDV(4), scheduled at hour 8 |
+
+The [manifest](data/manifest.json) records channel names and units, exact scenario definitions, seed, run outcomes, event onset, first active sample, and checksums. The CSVs use TEP-Rust's native sample timestamps. They keep the disturbance ground truth in the manifest, outside the signal columns.
+
+The paired runs match before the disturbance. After it, the mean cooling-water valve command XMV(10) rises by about 3.77 percentage points relative to the normal run while the mean reactor temperature XMEAS(9) changes by less than 0.01 °C. This is an example for tracing control behavior. A scored fault detection dataset will need independent runs and defined train/test splits.
+
+## Reproduce the runs
+
+With Node.js 22 or later, run from the repository root:
+
+```sh
+node generate.mjs
+```
+
+This regenerates both CSVs and the manifest under `data/`. Supply an alternate output directory as the first argument to generate a comparison copy. The generator verifies the included runtime files and upstream reference digest, checks both runs for completeness and expected label behavior, and confirms the pre-event and post-event controls response.
+
+The runtime is the official [TEP-Rust WebAssembly deployment](https://github.com/jkitchin/tep-rust/actions/runs/33278563214), executed locally in Node without MATLAB or a separate build step. Its source revision and file hashes are in the manifest. See the [runtime notices](runtime/NOTICE.md) and the original [Downs and Vogel paper](https://doi.org/10.1016/0098-1354%2893%2980018-I).
+
+## Next milestone
+
+Publish a full-plant process flow diagram and a detailed reactor cooling P&ID, plus a tag register and control narrative for that loop. Stable identifiers should let a user follow a plotted signal to an instrument, its equipment, the loop, and the event that affected it. Validate these links automatically before expanding to other loops, scenarios, document types, or plants.
+
+## License
+
+Original project contributions are provided under the [MIT License](LICENSE). The bundled TEP-Rust runtime retains its upstream [MIT](runtime/LICENSE), [NCSA](runtime/LICENSE-NCSA), and [attribution notices](runtime/NOTICE.md).

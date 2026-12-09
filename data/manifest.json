@@ -1,0 +1,323 @@
+{
+  "release": "0.1.0",
+  "simulator": {
+    "name": "TEP-Rust",
+    "runtime": "Official TEP Studio WebAssembly build",
+    "version": "0.0.0",
+    "upstream_deployment": "https://api.github.com/repos/jkitchin/tep-rust/deployments/6160793368",
+    "source_revision": "62388b06d0be28b12495d7f9718460542066eae9",
+    "self_check_digest": "c8a26889992f1719",
+    "runtime_sha256": {
+      "tepsim_wasm.mjs": "4f56d632004f3f207954b883c8751f19d5a3c305a8a1e29aba08418f3d6bc58c",
+      "tepsim_wasm_bg.wasm": "5bb83e1a3e38f65d806e62a19dad4420ac24b875e4d81b83e1c3eb750ee3a776"
+    }
+  },
+  "duration_hours": 24,
+  "integration_step_seconds": 1,
+  "sample_interval_seconds": 180,
+  "signals": [
+    {
+      "id": "time_hours",
+      "label": "Time",
+      "unit": "hr"
+    },
+    {
+      "id": "XMEAS_1_A_feed",
+      "label": "XMEAS(1) A Feed (stream 1)",
+      "unit": "kscmh"
+    },
+    {
+      "id": "XMEAS_2_D_feed",
+      "label": "XMEAS(2) D Feed (stream 2)",
+      "unit": "kg/hr"
+    },
+    {
+      "id": "XMEAS_3_E_feed",
+      "label": "XMEAS(3) E Feed (stream 3)",
+      "unit": "kg/hr"
+    },
+    {
+      "id": "XMEAS_4_total_feed",
+      "label": "XMEAS(4) A and C Feed (stream 4)",
+      "unit": "kscmh"
+    },
+    {
+      "id": "XMEAS_5_recycle_flow",
+      "label": "XMEAS(5) Recycle Flow (stream 8)",
+      "unit": "kscmh"
+    },
+    {
+      "id": "XMEAS_6_reactor_feed_rate",
+      "label": "XMEAS(6) Reactor Feed Rate (stream 6)",
+      "unit": "kscmh"
+    },
+    {
+      "id": "XMEAS_7_reactor_pressure",
+      "label": "XMEAS(7) Reactor Pressure",
+      "unit": "kPa gauge"
+    },
+    {
+      "id": "XMEAS_8_reactor_level",
+      "label": "XMEAS(8) Reactor Level",
+      "unit": "%"
+    },
+    {
+      "id": "XMEAS_9_reactor_temperature",
+      "label": "XMEAS(9) Reactor Temperature",
+      "unit": "Deg C"
+    },
+    {
+      "id": "XMEAS_10_purge_rate",
+      "label": "XMEAS(10) Purge Rate (stream 9)",
+      "unit": "kscmh"
+    },
+    {
+      "id": "XMEAS_11_separator_temperature",
+      "label": "XMEAS(11) Product Sep Temp",
+      "unit": "Deg C"
+    },
+    {
+      "id": "XMEAS_12_separator_level",
+      "label": "XMEAS(12) Product Sep Level",
+      "unit": "%"
+    },
+    {
+      "id": "XMEAS_13_separator_pressure",
+      "label": "XMEAS(13) Prod Sep Pressure",
+      "unit": "kPa gauge"
+    },
+    {
+      "id": "XMEAS_14_separator_underflow",
+      "label": "XMEAS(14) Prod Sep Underflow (stream 10)",
+      "unit": "m3/hr"
+    },
+    {
+      "id": "XMEAS_15_stripper_level",
+      "label": "XMEAS(15) Stripper Level",
+      "unit": "%"
+    },
+    {
+      "id": "XMEAS_16_stripper_pressure",
+      "label": "XMEAS(16) Stripper Pressure",
+      "unit": "kPa gauge"
+    },
+    {
+      "id": "XMEAS_17_stripper_underflow",
+      "label": "XMEAS(17) Stripper Underflow (stream 11)",
+      "unit": "m3/hr"
+    },
+    {
+      "id": "XMEAS_18_stripper_temperature",
+      "label": "XMEAS(18) Stripper Temperature",
+      "unit": "Deg C"
+    },
+    {
+      "id": "XMEAS_19_stripper_steam_flow",
+      "label": "XMEAS(19) Stripper Steam Flow",
+      "unit": "kg/hr"
+    },
+    {
+      "id": "XMEAS_20_compressor_work",
+      "label": "XMEAS(20) Compressor Work",
+      "unit": "kW"
+    },
+    {
+      "id": "XMEAS_21_reactor_cw_outlet",
+      "label": "XMEAS(21) Reactor Cooling Water Outlet Temp",
+      "unit": "Deg C"
+    },
+    {
+      "id": "XMEAS_22_condenser_cw_outlet",
+      "label": "XMEAS(22) Separator Cooling Water Outlet Temp",
+      "unit": "Deg C"
+    },
+    {
+      "id": "XMEAS_23_feed_A",
+      "label": "XMEAS(23) Component A",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_24_feed_B",
+      "label": "XMEAS(24) Component B",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_25_feed_C",
+      "label": "XMEAS(25) Component C",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_26_feed_D",
+      "label": "XMEAS(26) Component D",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_27_feed_E",
+      "label": "XMEAS(27) Component E",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_28_feed_F",
+      "label": "XMEAS(28) Component F",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_29_purge_A",
+      "label": "XMEAS(29) Component A",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_30_purge_B",
+      "label": "XMEAS(30) Component B",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_31_purge_C",
+      "label": "XMEAS(31) Component C",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_32_purge_D",
+      "label": "XMEAS(32) Component D",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_33_purge_E",
+      "label": "XMEAS(33) Component E",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_34_purge_F",
+      "label": "XMEAS(34) Component F",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_35_purge_G",
+      "label": "XMEAS(35) Component G",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_36_purge_H",
+      "label": "XMEAS(36) Component H",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_37_product_D",
+      "label": "XMEAS(37) Component D",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_38_product_E",
+      "label": "XMEAS(38) Component E",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_39_product_F",
+      "label": "XMEAS(39) Component F",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_40_product_G",
+      "label": "XMEAS(40) Component G",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMEAS_41_product_H",
+      "label": "XMEAS(41) Component H",
+      "unit": "Mole %"
+    },
+    {
+      "id": "XMV_1_D_feed_flow",
+      "label": "XMV(1) D Feed Flow (stream 2)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_2_E_feed_flow",
+      "label": "XMV(2) E Feed Flow (stream 3)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_3_A_feed_flow",
+      "label": "XMV(3) A Feed Flow (stream 1)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_4_total_feed_flow",
+      "label": "XMV(4) A and C Feed Flow (stream 4)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_5_compressor_recycle",
+      "label": "XMV(5) Compressor Recycle Valve",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_6_purge_valve",
+      "label": "XMV(6) Purge Valve (stream 9)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_7_separator_underflow",
+      "label": "XMV(7) Separator Pot Liquid Flow (stream 10)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_8_stripper_underflow",
+      "label": "XMV(8) Stripper Liquid Product Flow (stream 11)",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_9_stripper_steam",
+      "label": "XMV(9) Stripper Steam Valve",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_10_reactor_cw_flow",
+      "label": "XMV(10) Reactor Cooling Water Flow",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_11_condenser_cw_flow",
+      "label": "XMV(11) Condenser Cooling Water Flow",
+      "unit": "%"
+    },
+    {
+      "id": "XMV_12_agitator_speed",
+      "label": "XMV(12) Agitator Speed",
+      "unit": "%"
+    }
+  ],
+  "runs": [
+    {
+      "id": "normal",
+      "file": "normal.csv",
+      "csv_sha256": "44ac30b0e8e241066af9caa5e9694fbe239be8418c14c92e3b016f7de97024aa",
+      "scenario": "tepsim.scenario.v1;seed=1234567891;hours=24;step=2.777777777777778e-4;every=180;faults=;controlled=1;idv12=0;trip=1;continuous=0;integrator=euler;events=",
+      "scenario_digest": "73c8ce8ab8a8715a",
+      "seed": 1234567891,
+      "outcome": "completed",
+      "sample_count": 480,
+      "ground_truth": []
+    },
+    {
+      "id": "reactor-cooling-disturbance",
+      "file": "reactor-cooling-disturbance.csv",
+      "csv_sha256": "0aa2e598554be115586dc22359e269818fabc87a560619144efd86c13698c8df",
+      "scenario": "tepsim.scenario.v1;seed=1234567891;hours=24;step=2.777777777777778e-4;every=180;faults=;controlled=1;idv12=0;trip=1;continuous=0;integrator=euler;events=8:start:4",
+      "scenario_digest": "73c8ce8ab8a8715a",
+      "seed": 1234567891,
+      "outcome": "completed",
+      "sample_count": 480,
+      "ground_truth": [
+        {
+          "idv": 4,
+          "onset_hours": 8,
+          "kind": "step",
+          "variable": "Reactor cooling-water inlet temperature",
+          "magnitude_deg_c": 5,
+          "first_active_sample_hours": 8.049722222223227
+        }
+      ]
+    }
+  ]
+}
