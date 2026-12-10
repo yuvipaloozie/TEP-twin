@@ -31,7 +31,9 @@ The runtime is the official [TEP-Rust WebAssembly deployment](https://github.com
 
 The [reactor cooling plant records](plant/README.md) map the published signals to equipment, tagged instruments, streams, and the two controllers in the cascade. Run `node validate-plant.mjs` to check those links against the dataset.
 
-Next, use the record IDs in a full-plant process flow diagram, one detailed reactor cooling P&ID, and a short control narrative.
+The [reactor cooling design basis](design/reactor-cooling-basis.md) checks the two runs against the model's cooling-water and coil-duty relationships and records which hydraulic and mechanical inputs we still need. Reproduce the check with `node design/reactor-cooling-check.mjs`.
+
+Next, use the record IDs and design basis in a full-plant process flow diagram, one conceptual reactor cooling P&ID, and a short control narrative.
 
 ## License
 
