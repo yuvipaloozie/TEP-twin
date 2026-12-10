@@ -27,7 +27,9 @@ This regenerates both CSVs and the manifest under `data/`. Supply an alternate o
 
 The runtime is the official [TEP-Rust WebAssembly deployment](https://github.com/jkitchin/tep-rust/actions/runs/33278563214), executed locally in Node without MATLAB or a separate build step. Its source revision and file hashes are in the manifest. See the [runtime notices](runtime/NOTICE.md) and the original [Downs and Vogel paper](https://doi.org/10.1016/0098-1354%2893%2980018-I).
 
-## Next milestone
+## Conceptual drawing set
+
+The [drawing index](drawings/README.md) lists all six P&ID sheets and their process and signal continuations.
 
 The [reactor cooling plant records](plant/README.md) map the published signals to equipment, tagged instruments, streams, and the two controllers in the cascade. Run `node validate-plant.mjs` to check those links against the dataset.
 
