@@ -21,3 +21,5 @@ The [plant register](register.json) covers the published TEP Twin PFD and P&IDs 
 | All lines and field hardware | Sizes, classes, design pressure and temperature, materials and end connections, valve capacity and fail action, instrument ranges and mounting, and reviewed vents, drains, isolation and protection |
 
 Run `node validate-register.mjs` from the repository root to check every drawn equipment, valve and instrument tag, continuation labels and directions, local record references, simulator channels, and line-list synchronization. After changing the register, run `node validate-register.mjs --export-line-list` to regenerate the CSV. Run `node validate-plant.mjs` for the original reactor cooling case checks.
+
+The [reactor cooling sizing study](../design/reactor-cooling-sizing.md) records the working candidate for CW-001 through CW-003 and TCV-102. Register design fields stay open pending confirmation of utility pressures, coil pressure drop and valve data.

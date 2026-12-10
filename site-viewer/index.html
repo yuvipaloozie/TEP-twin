@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEP Twin · 3D process site</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div><h1>TEP Twin <span>/</span> Process site</h1><p>Tennessee Eastman Process · simulation replay</p></div>
+  <div class="actions" aria-label="Model views">
+    <button id="cooling" type="button" aria-pressed="false">Cooling loop</button>
+    <button id="top" type="button">Top view</button>
+    <button id="reset" type="button">Reset view</button>
+  </div>
+</header>
+<section class="replay" aria-label="Simulation replay">
+  <label for="run">Run</label>
+  <select id="run"><option value="normal">Normal operation</option><option value="reactor-cooling-disturbance">Reactor cooling disturbance</option></select>
+  <label for="time">Time</label>
+  <input id="time" type="range" min="0" max="479" value="0" step="1">
+  <output id="clock" for="time"></output>
+  <span id="event"></span>
+</section>
+<main class="workspace">
+  <section class="viewport" aria-label="Interactive 3D process site">
+    <div id="canvas"></div>
+    <div id="markers" aria-label="Equipment labels"></div>
+    <div class="legend" aria-label="Pipe colors">
+      <span><i class="process"></i>Process</span><span><i class="recycle"></i>Recycle / purge</span><span><i class="water"></i>Cooling water</span><span><i class="steam"></i>Steam / condensate</span>
+    </div>
+    <div class="scene-notes"><span>Concept layout · illustrative dimensions and routing</span><span>Drag to orbit · scroll to zoom</span></div>
+    <div id="hover-faceplate" class="hover-faceplate" hidden aria-hidden="true">
+  <div><strong id="hover-tag"></strong> <span id="hover-name"></span></div>
+  <dl id="hover-readings" class="readings"></dl>
+</div>
+<p id="fallback" hidden>3D rendering requires WebGL 2. Open the <a href="https://github.com/yuvipaloozie/TEP-twin/blob/main/site-viewer/site-preview.png">model image</a> for a static view.</p>
+  </section>
+  <aside class="panel" aria-label="Equipment inspection">
+    <h2>Equipment</h2>
+    <nav id="equipment" aria-label="Equipment list"></nav>
+    <section class="detail" aria-live="polite">
+      <span id="detail-tag"></span>
+      <h3 id="detail-name"></h3>
+      <dl id="detail-readings" class="readings"></dl>
+      <figure class="trend-panel">
+        <figcaption id="trend-name"></figcaption>
+        <canvas id="trend" width="224" height="86" role="img"></canvas>
+      </figure>
+      <a id="detail-drawing" target="_blank" rel="noreferrer">Open P&amp;ID ↗</a>
+    </section>
+  </aside>
+</main>
+</body></html>

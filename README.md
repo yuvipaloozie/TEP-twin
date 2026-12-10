@@ -41,6 +41,14 @@ The [reactor cooling design basis](design/reactor-cooling-basis.md) checks the t
 
 **TEP-PID-000** is the shared drawing-set legend. Use its [A4 plot](drawings/TEP-PID-000.pdf) and [editable DXF](drawings/TEP-PID-000.dxf) for the equipment and instrumentation symbols, line styles, tag formats, and engineering units across TEP Twin sheets.
 
+## Cooling hydraulics and 3D replay
+
+The [preliminary cooling sizing](design/reactor-cooling-sizing.md) gives pipe-size candidates, the pressure budget, and required valve Cv under three assumed utility pressure pairs. The supply and return tie-in pressures are the main open inputs.
+
+Open the [3D viewer from a local checkout](site-viewer/README.md) to orbit the conceptual site, inspect equipment faceplates, and replay both simulation runs. Use top view to inspect the routing and the cooling-loop view to focus on TCV-102.
+
+[![TEP Twin 3D site with the cooling valve faceplate and replay trend](site-viewer/site-preview.png)](site-viewer/README.md)
+
 ## License
 
 Original project contributions are provided under the [MIT License](LICENSE). The bundled TEP-Rust runtime retains its upstream [MIT](runtime/LICENSE), [NCSA](runtime/LICENSE-NCSA), and [attribution notices](runtime/NOTICE.md).
