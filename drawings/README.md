@@ -1,6 +1,6 @@
 # TEP Twin drawing index
 
-The conceptual set uses the original TEP flow topology, the pinned simulator control configuration, and the shared drafting legend. Equipment and instrument tags added for sheets 002–005 are provisional drawing identifiers. The machine-readable plant register currently covers the reactor cooling case.
+The conceptual set uses the original TEP flow topology, the pinned simulator control configuration, and the shared drafting legend. Equipment and instrument tags added for sheets 002–005 are provisional drawing identifiers. The [plant-wide register and line list](../plant/REGISTER.md) link the equipment, valves, instruments, lines and signals across the set.
 
 | Sheet | Scope | A4 plot | Editable DXF |
 | --- | --- | --- | --- |

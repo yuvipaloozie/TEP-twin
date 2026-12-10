@@ -1,5 +1,7 @@
 # Reactor cooling plant records
 
+See the [plant-wide register and line list](REGISTER.md) for coverage across P&IDs 001–005.
+
 [plant.json](plant.json) is the machine-readable tag register for the reactor cooling case. It models the cooling circuit and both temperature controllers used by the pinned simulator.
 
 | Simulator channel | Plant tag or endpoints | Meaning |

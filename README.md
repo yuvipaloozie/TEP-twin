@@ -29,7 +29,7 @@ The runtime is the official [TEP-Rust WebAssembly deployment](https://github.com
 
 ## Conceptual drawing set
 
-The [drawing index](drawings/README.md) lists all six P&ID sheets and their process and signal continuations.
+The [drawing index](drawings/README.md) lists all six P&ID sheets and their continuations. The [plant-wide register and line list](plant/REGISTER.md) link the drawn tags, line segments and simulator signals and record the open engineering work.
 
 The [reactor cooling plant records](plant/README.md) map the published signals to equipment, tagged instruments, streams, and the two controllers in the cascade. Run `node validate-plant.mjs` to check those links against the dataset.
 

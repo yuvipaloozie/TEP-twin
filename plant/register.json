@@ -1,0 +1,2121 @@
+{
+  "schema_version": "0.1.0",
+  "plant_id": "tep",
+  "status": "conceptual",
+  "scope": "Published PFD and P&ID sheets 001–005",
+  "simulator_revision": "62388b06d0be28b12495d7f9718460542066eae9",
+  "channels": {
+    "XMEAS(1)": {
+      "csv_column": "XMEAS_1_A_feed",
+      "unit": "kscmh",
+      "role": "measurement"
+    },
+    "XMEAS(2)": {
+      "csv_column": "XMEAS_2_D_feed",
+      "unit": "kg/hr",
+      "role": "measurement"
+    },
+    "XMEAS(3)": {
+      "csv_column": "XMEAS_3_E_feed",
+      "unit": "kg/hr",
+      "role": "measurement"
+    },
+    "XMEAS(4)": {
+      "csv_column": "XMEAS_4_total_feed",
+      "unit": "kscmh",
+      "role": "measurement"
+    },
+    "XMEAS(5)": {
+      "csv_column": "XMEAS_5_recycle_flow",
+      "unit": "kscmh",
+      "role": "measurement"
+    },
+    "XMEAS(7)": {
+      "csv_column": "XMEAS_7_reactor_pressure",
+      "unit": "kPa gauge",
+      "role": "measurement"
+    },
+    "XMEAS(8)": {
+      "csv_column": "XMEAS_8_reactor_level",
+      "unit": "%",
+      "role": "measurement"
+    },
+    "XMEAS(9)": {
+      "csv_column": "XMEAS_9_reactor_temperature",
+      "unit": "Deg C",
+      "role": "measurement"
+    },
+    "XMEAS(10)": {
+      "csv_column": "XMEAS_10_purge_rate",
+      "unit": "kscmh",
+      "role": "measurement"
+    },
+    "XMEAS(12)": {
+      "csv_column": "XMEAS_12_separator_level",
+      "unit": "%",
+      "role": "measurement"
+    },
+    "XMEAS(13)": {
+      "csv_column": "XMEAS_13_separator_pressure",
+      "unit": "kPa gauge",
+      "role": "measurement"
+    },
+    "XMEAS(15)": {
+      "csv_column": "XMEAS_15_stripper_level",
+      "unit": "%",
+      "role": "measurement"
+    },
+    "XMEAS(17)": {
+      "csv_column": "XMEAS_17_stripper_underflow",
+      "unit": "m3/hr",
+      "role": "measurement"
+    },
+    "XMEAS(18)": {
+      "csv_column": "XMEAS_18_stripper_temperature",
+      "unit": "Deg C",
+      "role": "measurement"
+    },
+    "XMEAS(19)": {
+      "csv_column": "XMEAS_19_stripper_steam_flow",
+      "unit": "kg/hr",
+      "role": "measurement"
+    },
+    "XMEAS(21)": {
+      "csv_column": "XMEAS_21_reactor_cw_outlet",
+      "unit": "Deg C",
+      "role": "measurement"
+    },
+    "XMEAS(22)": {
+      "csv_column": "XMEAS_22_condenser_cw_outlet",
+      "unit": "Deg C",
+      "role": "measurement"
+    },
+    "XMEAS(23)": {
+      "csv_column": "XMEAS_23_feed_A",
+      "unit": "Mole %",
+      "role": "measurement"
+    },
+    "XMEAS(26)": {
+      "csv_column": "XMEAS_26_feed_D",
+      "unit": "Mole %",
+      "role": "measurement"
+    },
+    "XMEAS(27)": {
+      "csv_column": "XMEAS_27_feed_E",
+      "unit": "Mole %",
+      "role": "measurement"
+    },
+    "XMEAS(30)": {
+      "csv_column": "XMEAS_30_purge_B",
+      "unit": "Mole %",
+      "role": "measurement"
+    },
+    "XMEAS(38)": {
+      "csv_column": "XMEAS_38_product_E",
+      "unit": "Mole %",
+      "role": "measurement"
+    },
+    "XMV(1)": {
+      "csv_column": "XMV_1_D_feed_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(2)": {
+      "csv_column": "XMV_2_E_feed_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(3)": {
+      "csv_column": "XMV_3_A_feed_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(4)": {
+      "csv_column": "XMV_4_total_feed_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(5)": {
+      "csv_column": "XMV_5_compressor_recycle",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(6)": {
+      "csv_column": "XMV_6_purge_valve",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(7)": {
+      "csv_column": "XMV_7_separator_underflow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(8)": {
+      "csv_column": "XMV_8_stripper_underflow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(9)": {
+      "csv_column": "XMV_9_stripper_steam",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(10)": {
+      "csv_column": "XMV_10_reactor_cw_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(11)": {
+      "csv_column": "XMV_11_condenser_cw_flow",
+      "unit": "%",
+      "role": "valve_command"
+    },
+    "XMV(12)": {
+      "csv_column": "XMV_12_agitator_speed",
+      "unit": "%",
+      "role": "drive_command"
+    }
+  },
+  "sources": {
+    "cooling_register": "plant.json",
+    "sheet_index": "../drawings/README.md",
+    "original_tep": "https://users.abo.fi/khaggblo/RS/Downs.pdf",
+    "model_controls": "https://github.com/jkitchin/tep-rust/blob/62388b06d0be28b12495d7f9718460542066eae9/crates/tepsim-control/src/lib.rs",
+    "run_manifest": "../data/manifest.json"
+  },
+  "engineering_actions": {
+    "feed-envelope": "Confirm upstream supply pressure, composition, normal and upset rates, and isolation basis for each feed.",
+    "boundary-conditions": "Confirm external min/normal/max flow, pressure, temperature, and available capacity or backpressure.",
+    "line-sizing": "Calculate line size, pressure drop, velocity, static head and operating envelope; define design pressure and temperature.",
+    "piping-spec": "Select material, schedule and piping class; define design joints, flange ratings, drains, vents and isolation where required.",
+    "valve-sizing": "Size capacity over operating and upset cases; verify pressure drop, controllability and service-specific choked flow or cavitation.",
+    "valve-mechanical": "Choose body, trim, actuator, end connections and fail action. Establish leakage and isolation requirements.",
+    "instrument-install": "Set ranges, accuracy, technology, nozzle or tap details, location, sample system or impulse tubing and electrical classification.",
+    "controls-implementation": "Document actual controller and signal implementation, modes, settings, alarms, overrides and loss-of-utility behavior.",
+    "protective-functions": "Perform an operability and hazard review. Establish relief, isolation, trips, disposal and independent protection requirements.",
+    "reactor-mechanical": "Develop reactor and nozzle datasheets, operating and design envelope, materials, agitation and cooling-coil differential pressure.",
+    "reactor-utility": "Confirm the approximately 95 deg C return is acceptable, define absolute supply/return pressure, coil losses and hot-water valve conditions.",
+    "exchanger-design": "Establish duty cases, exchanger thermal sizing, side pressure drops, materials, fouling and mechanical design conditions.",
+    "condenser-utility": "Define coolant operating envelope, return acceptance, pressure budget and condenser cooling performance.",
+    "separator-design": "Confirm vapor/liquid separation duty, levels, residence time and usable volume, nozzles and design envelope.",
+    "two-phase-hydraulics": "Check phase condition, pressure profile, flashing, liquid holdup and routing as applicable.",
+    "liquid-transfer": "Resolve driving head and any pump requirements, downstream backpressure, flashing and control-valve pressure budget.",
+    "rotating-equipment": "Select compressor performance basis, gas conditions, suction/discharge limits, start-up and protection including recirculation philosophy.",
+    "purge-disposal": "Define the receiving system, composition limits, acceptable discharge, capacity and backpressure.",
+    "column-design": "Establish stripping objectives, operating and design envelope, internals, nozzles and reboiler duty.",
+    "steam-system": "Confirm steam conditions, condensate backpressure, duty and drainage or trap requirements.",
+    "reboiler-circulation": "Confirm natural or forced circulation basis, two-phase pressure profile, static head and minimum circulation."
+  },
+  "equipment": [
+    {
+      "id": "tep.equipment.reactor",
+      "tag": "R-101",
+      "name": "Reactor",
+      "kind": "reactor",
+      "sheets": [
+        "001",
+        "002"
+      ],
+      "engineering": [
+        "reactor-mechanical",
+        "reactor-utility",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.equipment.condenser",
+      "tag": "E-101",
+      "name": "Product condenser",
+      "kind": "heat_exchanger",
+      "sheets": [
+        "003"
+      ],
+      "engineering": [
+        "exchanger-design",
+        "condenser-utility",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.equipment.separator",
+      "tag": "V-101",
+      "name": "Vapor/liquid separator",
+      "kind": "separator",
+      "sheets": [
+        "003"
+      ],
+      "engineering": [
+        "separator-design",
+        "liquid-transfer",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.equipment.recycle-compressor",
+      "tag": "C-101",
+      "name": "Recycle compressor",
+      "kind": "compressor",
+      "sheets": [
+        "004"
+      ],
+      "engineering": [
+        "rotating-equipment",
+        "purge-disposal",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.equipment.stripper",
+      "tag": "T-101",
+      "name": "Product stripper",
+      "kind": "column",
+      "sheets": [
+        "005"
+      ],
+      "engineering": [
+        "column-design",
+        "liquid-transfer",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.equipment.reboiler",
+      "tag": "E-102",
+      "name": "Stripper steam reboiler",
+      "kind": "heat_exchanger",
+      "sheets": [
+        "005"
+      ],
+      "engineering": [
+        "exchanger-design",
+        "steam-system",
+        "protective-functions"
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "tep.boundary.feed-a",
+      "name": "A feed",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.feed-d",
+      "name": "D feed",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.feed-e",
+      "name": "E feed",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.feed-abc",
+      "name": "Mixed A/B/C feed",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.purge",
+      "name": "Purge destination",
+      "engineering": [
+        "purge-disposal"
+      ]
+    },
+    {
+      "id": "tep.boundary.product",
+      "name": "G/H product destination",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.steam-supply",
+      "name": "Steam supply",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.condensate-return",
+      "name": "Condensate return",
+      "engineering": [
+        "boundary-conditions"
+      ]
+    },
+    {
+      "id": "tep.boundary.cooling-water-supply",
+      "name": "Cooling-water supply",
+      "engineering": [
+        "boundary-conditions",
+        "reactor-utility",
+        "condenser-utility"
+      ]
+    },
+    {
+      "id": "tep.boundary.cooling-water-return",
+      "name": "Cooling-water return",
+      "engineering": [
+        "boundary-conditions",
+        "reactor-utility",
+        "condenser-utility"
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "id": "tep.junction.feed-mixing",
+      "name": "Feed mixing zone",
+      "sheet": "002"
+    },
+    {
+      "id": "tep.junction.separator-vapor-purge",
+      "name": "Separator vapor and purge split",
+      "sheet": "004"
+    },
+    {
+      "id": "tep.junction.compressor-suction",
+      "name": "Compressor suction and recycle-bypass return junction",
+      "sheet": "004"
+    },
+    {
+      "id": "tep.junction.compressor-discharge",
+      "name": "Compressor discharge and recycle-bypass takeoff",
+      "sheet": "004"
+    },
+    {
+      "id": "tep.junction.stripper-bottoms",
+      "name": "Stripper bottoms and reboiler circulation takeoff",
+      "sheet": "005"
+    }
+  ],
+  "valves": [
+    {
+      "id": "tep.instrument.reactor-cw-valve",
+      "tag": "TCV-102",
+      "name": "Reactor cooling-water return valve",
+      "kind": "control_valve",
+      "sheets": [
+        "001"
+      ],
+      "line_id": "tep.stream.reactor-cw-outlet",
+      "controller_id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "model_ref": "XMV(10)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-201",
+      "tag": "FCV-201",
+      "name": "A feed control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "002"
+      ],
+      "line_id": "tep.stream.tep-01",
+      "controller_id": "tep.instrument.fic-201",
+      "model_ref": "XMV(3)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-202",
+      "tag": "FCV-202",
+      "name": "D feed control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "002"
+      ],
+      "line_id": "tep.stream.tep-02",
+      "controller_id": "tep.instrument.fic-202",
+      "model_ref": "XMV(1)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-203",
+      "tag": "FCV-203",
+      "name": "E feed control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "002"
+      ],
+      "line_id": "tep.stream.tep-03",
+      "controller_id": "tep.instrument.fic-203",
+      "model_ref": "XMV(2)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.lcv-312",
+      "tag": "LCV-312",
+      "name": "Separator liquid level control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "003"
+      ],
+      "line_id": "tep.stream.tep-10",
+      "controller_id": "tep.instrument.lic-312",
+      "model_ref": "XMV(7)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-313",
+      "tag": "FCV-313",
+      "name": "Condenser cooling-water return valve",
+      "kind": "control_valve",
+      "sheets": [
+        "003"
+      ],
+      "line_id": "tep.stream.cw-005",
+      "controller_id": "tep.instrument.fic-313",
+      "model_ref": "XMV(11)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-401",
+      "tag": "FCV-401",
+      "name": "Compressor recirculation valve",
+      "kind": "control_valve",
+      "sheets": [
+        "004"
+      ],
+      "line_id": "tep.stream.rec-byp-01",
+      "controller_id": "tep.instrument.fic-401",
+      "model_ref": "XMV(5)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-402",
+      "tag": "FCV-402",
+      "name": "Purge control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "004"
+      ],
+      "line_id": "tep.stream.tep-09",
+      "controller_id": "tep.instrument.fy-402",
+      "model_ref": "XMV(6)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-501",
+      "tag": "FCV-501",
+      "name": "Mixed A/B/C feed control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "005"
+      ],
+      "line_id": "tep.stream.tep-04",
+      "controller_id": "tep.instrument.fic-501",
+      "model_ref": "XMV(4)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.fcv-502",
+      "tag": "FCV-502",
+      "name": "Reboiler steam control valve",
+      "kind": "control_valve",
+      "sheets": [
+        "005"
+      ],
+      "line_id": "tep.stream.stm-001",
+      "controller_id": "tep.instrument.fic-502",
+      "model_ref": "XMV(9)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.instrument.lcv-503",
+      "tag": "LCV-503",
+      "name": "Stripper bottoms product valve",
+      "kind": "control_valve",
+      "sheets": [
+        "005"
+      ],
+      "line_id": "tep.stream.tep-11",
+      "controller_id": "tep.instrument.lic-503",
+      "model_ref": "XMV(8)",
+      "specification": null,
+      "cv": null,
+      "fail_action": null,
+      "engineering": [
+        "valve-sizing",
+        "valve-mechanical",
+        "protective-functions"
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "id": "tep.instrument.reactor-temperature",
+      "tag": "TT-101",
+      "name": "Reactor temperature transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "001"
+      ],
+      "model_ref": "XMEAS(9)",
+      "observes_id": "tep.equipment.reactor",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-temperature-controller",
+      "tag": "TIC-101",
+      "name": "Reactor temperature controller",
+      "kind": "controller",
+      "sheets": [
+        "001"
+      ],
+      "model_ref": "CONTRL18",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-cw-outlet-temperature",
+      "tag": "TT-102",
+      "name": "Reactor cooling-water outlet temperature transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "001"
+      ],
+      "model_ref": "XMEAS(21)",
+      "observes_id": "tep.stream.reactor-cw-outlet",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "tag": "TIC-102",
+      "name": "Reactor cooling-water outlet temperature controller",
+      "kind": "controller",
+      "sheets": [
+        "001"
+      ],
+      "model_ref": "CONTRL10",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-201",
+      "tag": "FT-201",
+      "name": "A feed flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "XMEAS(1)",
+      "observes_id": "tep.stream.tep-01",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-201",
+      "tag": "FIC-201",
+      "name": "A feed flow controller",
+      "kind": "controller",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "CONTRL3",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-202",
+      "tag": "FT-202",
+      "name": "D feed flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "XMEAS(2)",
+      "observes_id": "tep.stream.tep-02",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-202",
+      "tag": "FIC-202",
+      "name": "D feed flow controller",
+      "kind": "controller",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "CONTRL1",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-203",
+      "tag": "FT-203",
+      "name": "E feed flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "XMEAS(3)",
+      "observes_id": "tep.stream.tep-03",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-203",
+      "tag": "FIC-203",
+      "name": "E feed flow controller",
+      "kind": "controller",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "CONTRL2",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.pt-211",
+      "tag": "PT-211",
+      "name": "Reactor pressure transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "XMEAS(7)",
+      "observes_id": "tep.equipment.reactor",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.lt-212",
+      "tag": "LT-212",
+      "name": "Reactor level transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "XMEAS(8)",
+      "observes_id": "tep.equipment.reactor",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.lic-212",
+      "tag": "LIC-212",
+      "name": "Reactor level controller",
+      "kind": "controller",
+      "sheets": [
+        "002"
+      ],
+      "model_ref": "CONTRL17",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.pt-311",
+      "tag": "PT-311",
+      "name": "Separator pressure transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "003"
+      ],
+      "model_ref": "XMEAS(13)",
+      "observes_id": "tep.equipment.separator",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.lt-312",
+      "tag": "LT-312",
+      "name": "Separator level transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "003"
+      ],
+      "model_ref": "XMEAS(12)",
+      "observes_id": "tep.equipment.separator",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.lic-312",
+      "tag": "LIC-312",
+      "name": "Separator level controller",
+      "kind": "controller",
+      "sheets": [
+        "003"
+      ],
+      "model_ref": "CONTRL7",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-313",
+      "tag": "FIC-313",
+      "name": "Condenser cooling controller using stripper underflow",
+      "kind": "controller",
+      "sheets": [
+        "003"
+      ],
+      "model_ref": "CONTRL11",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.tt-314",
+      "tag": "TT-314",
+      "name": "Condenser cooling-water return temperature transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "003"
+      ],
+      "model_ref": "XMEAS(22)",
+      "observes_id": "tep.stream.cw-005",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-401",
+      "tag": "FT-401",
+      "name": "Compressed recycle flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "004"
+      ],
+      "model_ref": "XMEAS(5)",
+      "observes_id": "tep.stream.tep-08",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-401",
+      "tag": "FIC-401",
+      "name": "Compressed recycle flow controller",
+      "kind": "controller",
+      "sheets": [
+        "004"
+      ],
+      "model_ref": "CONTRL5",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-402",
+      "tag": "FT-402",
+      "name": "Purge flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "004"
+      ],
+      "model_ref": "XMEAS(10)",
+      "observes_id": "tep.stream.tep-09",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-402",
+      "tag": "FIC-402",
+      "name": "Purge flow controller",
+      "kind": "controller",
+      "sheets": [
+        "004"
+      ],
+      "model_ref": "CONTRL6",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.fy-402",
+      "tag": "FY-402",
+      "name": "Purge valve pressure override and command selection",
+      "kind": "logic_function",
+      "sheets": [
+        "004"
+      ],
+      "model_ref": "driver pressure override",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-501",
+      "tag": "FT-501",
+      "name": "Mixed A/B/C feed flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "XMEAS(4)",
+      "observes_id": "tep.stream.tep-04",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-501",
+      "tag": "FIC-501",
+      "name": "Mixed A/B/C feed flow controller",
+      "kind": "controller",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "CONTRL4",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.ft-502",
+      "tag": "FT-502",
+      "name": "Reboiler steam flow transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "XMEAS(19)",
+      "observes_id": "tep.stream.stm-001",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.fic-502",
+      "tag": "FIC-502",
+      "name": "Reboiler steam flow controller",
+      "kind": "controller",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "CONTRL9",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.tt-502",
+      "tag": "TT-502",
+      "name": "Stripper temperature transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "XMEAS(18)",
+      "observes_id": "tep.equipment.stripper",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.tic-502",
+      "tag": "TIC-502",
+      "name": "Stripper temperature controller",
+      "kind": "controller",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "CONTRL16",
+      "engineering": [
+        "controls-implementation"
+      ]
+    },
+    {
+      "id": "tep.instrument.lt-503",
+      "tag": "LT-503",
+      "name": "Stripper level transmitter",
+      "kind": "transmitter",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "XMEAS(15)",
+      "observes_id": "tep.equipment.stripper",
+      "engineering": [
+        "instrument-install"
+      ]
+    },
+    {
+      "id": "tep.instrument.lic-503",
+      "tag": "LIC-503",
+      "name": "Stripper level controller",
+      "kind": "controller",
+      "sheets": [
+        "005"
+      ],
+      "model_ref": "CONTRL8",
+      "engineering": [
+        "controls-implementation"
+      ]
+    }
+  ],
+  "model_points": [
+    {
+      "id": "tep.point.stripper-underflow",
+      "name": "Modeled stripper underflow",
+      "sheet": "005",
+      "model_ref": "XMEAS(17)",
+      "note": "Point shown as a model signal continuation. Physical instrument assignment is open."
+    },
+    {
+      "id": "tep.point.feed-composition-a",
+      "name": "Feed A analyzer channel",
+      "sheet": "002",
+      "model_ref": "XMEAS(23)",
+      "note": "CONTRL13 trims A feed flow."
+    },
+    {
+      "id": "tep.point.feed-composition-d",
+      "name": "Feed D analyzer channel",
+      "sheet": "002",
+      "model_ref": "XMEAS(26)",
+      "note": "CONTRL14 trims D feed flow."
+    },
+    {
+      "id": "tep.point.feed-composition-e",
+      "name": "Feed E analyzer channel",
+      "sheet": "002",
+      "model_ref": "XMEAS(27)",
+      "note": "CONTRL15 trims E feed flow."
+    },
+    {
+      "id": "tep.point.purge-composition-b",
+      "name": "Purge B analyzer channel",
+      "sheet": "004",
+      "model_ref": "XMEAS(30)",
+      "note": "CONTRL19 trims purge flow."
+    },
+    {
+      "id": "tep.point.product-composition-e",
+      "name": "Product E analyzer channel",
+      "sheet": "005",
+      "model_ref": "XMEAS(38)",
+      "note": "CONTRL20 trims stripper temperature."
+    },
+    {
+      "id": "tep.point.reactor-agitator-command",
+      "name": "Reactor agitator command",
+      "sheet": "002",
+      "model_ref": "XMV(12)",
+      "note": "Drive and equipment detail remain open."
+    }
+  ],
+  "lines": [
+    {
+      "id": "tep.stream.reactor-cw-supply",
+      "ref": "CW-001",
+      "reference_status": "drawn",
+      "sheets": [
+        "001"
+      ],
+      "paper_stream": null,
+      "service": "Reactor cooling-water supply",
+      "from": {
+        "id": "tep.boundary.cooling-water-supply"
+      },
+      "to": {
+        "id": "tep.equipment.reactor",
+        "connection": "cooling bundle inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reactor-utility"
+      ]
+    },
+    {
+      "id": "tep.stream.reactor-cw-outlet",
+      "ref": "CW-002",
+      "reference_status": "drawn",
+      "sheets": [
+        "001"
+      ],
+      "paper_stream": 12,
+      "service": "Reactor cooling bundle outlet to valve",
+      "from": {
+        "id": "tep.equipment.reactor",
+        "connection": "cooling bundle outlet"
+      },
+      "to": {
+        "id": "tep.instrument.reactor-cw-valve",
+        "connection": "inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reactor-utility"
+      ]
+    },
+    {
+      "id": "tep.stream.reactor-cw-return",
+      "ref": "CW-003",
+      "reference_status": "drawn",
+      "sheets": [
+        "001"
+      ],
+      "paper_stream": 12,
+      "service": "Cooling-water return downstream of TCV-102",
+      "from": {
+        "id": "tep.instrument.reactor-cw-valve",
+        "connection": "outlet"
+      },
+      "to": {
+        "id": "tep.boundary.cooling-water-return"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reactor-utility"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-01",
+      "ref": "TEP-01",
+      "reference_status": "drawn",
+      "sheets": [
+        "002"
+      ],
+      "paper_stream": 1,
+      "service": "A feed",
+      "from": {
+        "id": "tep.boundary.feed-a"
+      },
+      "to": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "valves": [
+        "tep.instrument.fcv-201"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "feed-envelope"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-02",
+      "ref": "TEP-02",
+      "reference_status": "drawn",
+      "sheets": [
+        "002"
+      ],
+      "paper_stream": 2,
+      "service": "D feed",
+      "from": {
+        "id": "tep.boundary.feed-d"
+      },
+      "to": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "valves": [
+        "tep.instrument.fcv-202"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "feed-envelope"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-03",
+      "ref": "TEP-03",
+      "reference_status": "drawn",
+      "sheets": [
+        "002"
+      ],
+      "paper_stream": 3,
+      "service": "E feed",
+      "from": {
+        "id": "tep.boundary.feed-e"
+      },
+      "to": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "valves": [
+        "tep.instrument.fcv-203"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "feed-envelope"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-04",
+      "ref": "TEP-04",
+      "reference_status": "drawn",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": 4,
+      "service": "Mixed A/B/C feed",
+      "from": {
+        "id": "tep.boundary.feed-abc"
+      },
+      "to": {
+        "id": "tep.equipment.stripper",
+        "connection": "mixed feed inlet"
+      },
+      "valves": [
+        "tep.instrument.fcv-501"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "feed-envelope",
+        "column-design"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-05",
+      "ref": "TEP-05",
+      "reference_status": "drawn",
+      "sheets": [
+        "005",
+        "002"
+      ],
+      "paper_stream": 5,
+      "service": "Stripper overhead recycle",
+      "from": {
+        "id": "tep.equipment.stripper",
+        "connection": "overhead vapor"
+      },
+      "to": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "column-design"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-06",
+      "ref": "TEP-06",
+      "reference_status": "drawn",
+      "sheets": [
+        "002"
+      ],
+      "paper_stream": 6,
+      "service": "Mixed reactor feed",
+      "from": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "to": {
+        "id": "tep.equipment.reactor",
+        "connection": "process feed inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "feed-envelope",
+        "reactor-mechanical"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-07",
+      "ref": "TEP-07",
+      "reference_status": "drawn",
+      "sheets": [
+        "002",
+        "003"
+      ],
+      "paper_stream": 7,
+      "service": "Reactor effluent",
+      "from": {
+        "id": "tep.equipment.reactor",
+        "connection": "process outlet"
+      },
+      "to": {
+        "id": "tep.equipment.condenser",
+        "connection": "process inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reactor-mechanical",
+        "exchanger-design"
+      ]
+    },
+    {
+      "id": "tep.stream.con-out-01",
+      "ref": "CON-OUT-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "003"
+      ],
+      "paper_stream": null,
+      "service": "Condenser two-phase outlet",
+      "from": {
+        "id": "tep.equipment.condenser",
+        "connection": "process outlet"
+      },
+      "to": {
+        "id": "tep.equipment.separator",
+        "connection": "process inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "two-phase-hydraulics",
+        "separator-design"
+      ]
+    },
+    {
+      "id": "tep.stream.cw-004",
+      "ref": "CW-004",
+      "reference_status": "register_only",
+      "on_sheet_label": "CWS",
+      "sheets": [
+        "003"
+      ],
+      "paper_stream": null,
+      "service": "Condenser cooling-water supply",
+      "from": {
+        "id": "tep.boundary.cooling-water-supply"
+      },
+      "to": {
+        "id": "tep.equipment.condenser",
+        "connection": "cooling-water inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "condenser-utility"
+      ]
+    },
+    {
+      "id": "tep.stream.cw-005",
+      "ref": "CW-005",
+      "reference_status": "register_only",
+      "on_sheet_label": "CWR",
+      "sheets": [
+        "003"
+      ],
+      "paper_stream": 13,
+      "service": "Condenser cooling-water return",
+      "from": {
+        "id": "tep.equipment.condenser",
+        "connection": "cooling-water outlet"
+      },
+      "to": {
+        "id": "tep.boundary.cooling-water-return"
+      },
+      "valves": [
+        "tep.instrument.fcv-313"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "condenser-utility"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-vap-01",
+      "ref": "TEP-VAP-01",
+      "reference_status": "drawn",
+      "sheets": [
+        "003",
+        "004"
+      ],
+      "paper_stream": null,
+      "service": "Separator vapor to purge split",
+      "from": {
+        "id": "tep.equipment.separator",
+        "connection": "overhead vapor"
+      },
+      "to": {
+        "id": "tep.junction.separator-vapor-purge"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.rec-suc-01",
+      "ref": "REC-SUC-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "004"
+      ],
+      "paper_stream": null,
+      "service": "Separator vapor to compressor suction junction",
+      "from": {
+        "id": "tep.junction.separator-vapor-purge"
+      },
+      "to": {
+        "id": "tep.junction.compressor-suction"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.rec-suc-02",
+      "ref": "REC-SUC-02",
+      "reference_status": "register_only",
+      "sheets": [
+        "004"
+      ],
+      "paper_stream": null,
+      "service": "Compressor suction",
+      "from": {
+        "id": "tep.junction.compressor-suction"
+      },
+      "to": {
+        "id": "tep.equipment.recycle-compressor",
+        "connection": "suction"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.rec-dis-01",
+      "ref": "REC-DIS-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "004"
+      ],
+      "paper_stream": null,
+      "service": "Compressor discharge before recirculation takeoff",
+      "from": {
+        "id": "tep.equipment.recycle-compressor",
+        "connection": "discharge"
+      },
+      "to": {
+        "id": "tep.junction.compressor-discharge"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.rec-byp-01",
+      "ref": "REC-BYP-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "004"
+      ],
+      "paper_stream": null,
+      "service": "Compressor recirculation bypass",
+      "from": {
+        "id": "tep.junction.compressor-discharge"
+      },
+      "to": {
+        "id": "tep.junction.compressor-suction"
+      },
+      "valves": [
+        "tep.instrument.fcv-401"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-08",
+      "ref": "TEP-08",
+      "reference_status": "drawn",
+      "sheets": [
+        "004",
+        "002"
+      ],
+      "paper_stream": 8,
+      "service": "Compressed recycle to mixing zone",
+      "from": {
+        "id": "tep.junction.compressor-discharge"
+      },
+      "to": {
+        "id": "tep.junction.feed-mixing"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "rotating-equipment"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-09",
+      "ref": "TEP-09",
+      "reference_status": "drawn",
+      "sheets": [
+        "004"
+      ],
+      "paper_stream": 9,
+      "service": "Purge",
+      "from": {
+        "id": "tep.junction.separator-vapor-purge"
+      },
+      "to": {
+        "id": "tep.boundary.purge"
+      },
+      "valves": [
+        "tep.instrument.fcv-402"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "purge-disposal",
+        "protective-functions"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-10",
+      "ref": "TEP-10",
+      "reference_status": "drawn",
+      "sheets": [
+        "003",
+        "005"
+      ],
+      "paper_stream": 10,
+      "service": "Separator liquid to stripper",
+      "from": {
+        "id": "tep.equipment.separator",
+        "connection": "bottom liquid outlet"
+      },
+      "to": {
+        "id": "tep.equipment.stripper",
+        "connection": "separator liquid inlet"
+      },
+      "valves": [
+        "tep.instrument.lcv-312"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "liquid-transfer",
+        "two-phase-hydraulics"
+      ]
+    },
+    {
+      "id": "tep.stream.str-btm-01",
+      "ref": "STR-BTM-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": null,
+      "service": "Stripper bottoms before product / reboiler split",
+      "from": {
+        "id": "tep.equipment.stripper",
+        "connection": "bottom liquid outlet"
+      },
+      "to": {
+        "id": "tep.junction.stripper-bottoms"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "liquid-transfer",
+        "column-design"
+      ]
+    },
+    {
+      "id": "tep.stream.reb-in-01",
+      "ref": "REB-IN-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": null,
+      "service": "Reboiler process feed",
+      "from": {
+        "id": "tep.junction.stripper-bottoms"
+      },
+      "to": {
+        "id": "tep.equipment.reboiler",
+        "connection": "process inlet"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reboiler-circulation"
+      ]
+    },
+    {
+      "id": "tep.stream.reb-ret-01",
+      "ref": "REB-RET-01",
+      "reference_status": "register_only",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": null,
+      "service": "Reboiler process return",
+      "from": {
+        "id": "tep.equipment.reboiler",
+        "connection": "process outlet"
+      },
+      "to": {
+        "id": "tep.equipment.stripper",
+        "connection": "reboiler return"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "reboiler-circulation",
+        "two-phase-hydraulics"
+      ]
+    },
+    {
+      "id": "tep.stream.stm-001",
+      "ref": "STM-001",
+      "reference_status": "register_only",
+      "on_sheet_label": "STM",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": null,
+      "service": "Reboiler steam supply",
+      "from": {
+        "id": "tep.boundary.steam-supply"
+      },
+      "to": {
+        "id": "tep.equipment.reboiler",
+        "connection": "steam inlet"
+      },
+      "valves": [
+        "tep.instrument.fcv-502"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "steam-system"
+      ]
+    },
+    {
+      "id": "tep.stream.cond-001",
+      "ref": "COND-001",
+      "reference_status": "register_only",
+      "on_sheet_label": "COND",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": null,
+      "service": "Reboiler condensate return",
+      "from": {
+        "id": "tep.equipment.reboiler",
+        "connection": "condensate outlet"
+      },
+      "to": {
+        "id": "tep.boundary.condensate-return"
+      },
+      "valves": [],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "steam-system"
+      ]
+    },
+    {
+      "id": "tep.stream.tep-11",
+      "ref": "TEP-11",
+      "reference_status": "drawn",
+      "sheets": [
+        "005"
+      ],
+      "paper_stream": 11,
+      "service": "Stripper bottoms product",
+      "from": {
+        "id": "tep.junction.stripper-bottoms"
+      },
+      "to": {
+        "id": "tep.boundary.product"
+      },
+      "valves": [
+        "tep.instrument.lcv-503"
+      ],
+      "nominal_size": null,
+      "piping_class": null,
+      "design_pressure": null,
+      "design_temperature": null,
+      "engineering": [
+        "line-sizing",
+        "piping-spec",
+        "liquid-transfer",
+        "boundary-conditions"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "tep.signal.xmeas-09",
+      "from_id": "tep.instrument.reactor-temperature",
+      "to_id": "tep.instrument.reactor-temperature-controller",
+      "kind": "measurement",
+      "model_ref": "XMEAS(9)"
+    },
+    {
+      "id": "tep.signal.reactor-cw-outlet-temperature-setpoint",
+      "from_id": "tep.instrument.reactor-temperature-controller",
+      "to_id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "kind": "setpoint",
+      "model_ref": "CONTRL10 setpoint"
+    },
+    {
+      "id": "tep.signal.xmeas-21",
+      "from_id": "tep.instrument.reactor-cw-outlet-temperature",
+      "to_id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "kind": "measurement",
+      "model_ref": "XMEAS(21)"
+    },
+    {
+      "id": "tep.signal.xmv-10",
+      "from_id": "tep.instrument.reactor-cw-outlet-temperature-controller",
+      "to_id": "tep.instrument.reactor-cw-valve",
+      "kind": "command",
+      "model_ref": "XMV(10)"
+    },
+    {
+      "id": "tep.signal.ft-201-to-fic-201",
+      "from_id": "tep.instrument.ft-201",
+      "to_id": "tep.instrument.fic-201",
+      "kind": "measurement",
+      "model_ref": "XMEAS(1)"
+    },
+    {
+      "id": "tep.signal.fic-201-to-fcv-201",
+      "from_id": "tep.instrument.fic-201",
+      "to_id": "tep.instrument.fcv-201",
+      "kind": "command",
+      "model_ref": "XMV(3)"
+    },
+    {
+      "id": "tep.signal.ft-202-to-fic-202",
+      "from_id": "tep.instrument.ft-202",
+      "to_id": "tep.instrument.fic-202",
+      "kind": "measurement",
+      "model_ref": "XMEAS(2)"
+    },
+    {
+      "id": "tep.signal.fic-202-to-fcv-202",
+      "from_id": "tep.instrument.fic-202",
+      "to_id": "tep.instrument.fcv-202",
+      "kind": "command",
+      "model_ref": "XMV(1)"
+    },
+    {
+      "id": "tep.signal.ft-203-to-fic-203",
+      "from_id": "tep.instrument.ft-203",
+      "to_id": "tep.instrument.fic-203",
+      "kind": "measurement",
+      "model_ref": "XMEAS(3)"
+    },
+    {
+      "id": "tep.signal.fic-203-to-fcv-203",
+      "from_id": "tep.instrument.fic-203",
+      "to_id": "tep.instrument.fcv-203",
+      "kind": "command",
+      "model_ref": "XMV(2)"
+    },
+    {
+      "id": "tep.signal.lt-312-to-lic-312",
+      "from_id": "tep.instrument.lt-312",
+      "to_id": "tep.instrument.lic-312",
+      "kind": "measurement",
+      "model_ref": "XMEAS(12)"
+    },
+    {
+      "id": "tep.signal.lic-312-to-lcv-312",
+      "from_id": "tep.instrument.lic-312",
+      "to_id": "tep.instrument.lcv-312",
+      "kind": "command",
+      "model_ref": "XMV(7)"
+    },
+    {
+      "id": "tep.signal.ft-401-to-fic-401",
+      "from_id": "tep.instrument.ft-401",
+      "to_id": "tep.instrument.fic-401",
+      "kind": "measurement",
+      "model_ref": "XMEAS(5)"
+    },
+    {
+      "id": "tep.signal.fic-401-to-fcv-401",
+      "from_id": "tep.instrument.fic-401",
+      "to_id": "tep.instrument.fcv-401",
+      "kind": "command",
+      "model_ref": "XMV(5)"
+    },
+    {
+      "id": "tep.signal.ft-501-to-fic-501",
+      "from_id": "tep.instrument.ft-501",
+      "to_id": "tep.instrument.fic-501",
+      "kind": "measurement",
+      "model_ref": "XMEAS(4)"
+    },
+    {
+      "id": "tep.signal.fic-501-to-fcv-501",
+      "from_id": "tep.instrument.fic-501",
+      "to_id": "tep.instrument.fcv-501",
+      "kind": "command",
+      "model_ref": "XMV(4)"
+    },
+    {
+      "id": "tep.signal.ft-502-to-fic-502",
+      "from_id": "tep.instrument.ft-502",
+      "to_id": "tep.instrument.fic-502",
+      "kind": "measurement",
+      "model_ref": "XMEAS(19)"
+    },
+    {
+      "id": "tep.signal.fic-502-to-fcv-502",
+      "from_id": "tep.instrument.fic-502",
+      "to_id": "tep.instrument.fcv-502",
+      "kind": "command",
+      "model_ref": "XMV(9)"
+    },
+    {
+      "id": "tep.signal.lt-503-to-lic-503",
+      "from_id": "tep.instrument.lt-503",
+      "to_id": "tep.instrument.lic-503",
+      "kind": "measurement",
+      "model_ref": "XMEAS(15)"
+    },
+    {
+      "id": "tep.signal.lic-503-to-lcv-503",
+      "from_id": "tep.instrument.lic-503",
+      "to_id": "tep.instrument.lcv-503",
+      "kind": "command",
+      "model_ref": "XMV(8)"
+    },
+    {
+      "id": "tep.signal.lt-212-to-lic-212",
+      "from_id": "tep.instrument.lt-212",
+      "to_id": "tep.instrument.lic-212",
+      "kind": "measurement",
+      "model_ref": "XMEAS(8)"
+    },
+    {
+      "id": "tep.signal.sig-rlv-01",
+      "from_id": "tep.instrument.lic-212",
+      "to_id": "tep.instrument.fic-501",
+      "kind": "setpoint",
+      "model_ref": "CONTRL4 setpoint",
+      "drawing_ref": "SIG-RLV-01",
+      "sheets": [
+        "002",
+        "005"
+      ]
+    },
+    {
+      "id": "tep.signal.sig-spr-01",
+      "from_id": "tep.instrument.pt-311",
+      "to_id": "tep.instrument.fy-402",
+      "kind": "measurement",
+      "model_ref": "XMEAS(13)",
+      "drawing_ref": "SIG-SPR-01",
+      "sheets": [
+        "003",
+        "004"
+      ]
+    },
+    {
+      "id": "tep.signal.sig-suf-01",
+      "from_id": "tep.point.stripper-underflow",
+      "to_id": "tep.instrument.fic-313",
+      "kind": "measurement",
+      "model_ref": "XMEAS(17)",
+      "drawing_ref": "SIG-SUF-01",
+      "sheets": [
+        "005",
+        "003"
+      ]
+    },
+    {
+      "id": "tep.signal.fic-313-to-fcv-313",
+      "from_id": "tep.instrument.fic-313",
+      "to_id": "tep.instrument.fcv-313",
+      "kind": "command",
+      "model_ref": "XMV(11)"
+    },
+    {
+      "id": "tep.signal.ft-402-to-fic-402",
+      "from_id": "tep.instrument.ft-402",
+      "to_id": "tep.instrument.fic-402",
+      "kind": "measurement",
+      "model_ref": "XMEAS(10)"
+    },
+    {
+      "id": "tep.signal.fic-402-to-fy-402",
+      "from_id": "tep.instrument.fic-402",
+      "to_id": "tep.instrument.fy-402",
+      "kind": "internal_control",
+      "model_ref": "CONTRL6 flow-control demand"
+    },
+    {
+      "id": "tep.signal.fy-402-to-fcv-402",
+      "from_id": "tep.instrument.fy-402",
+      "to_id": "tep.instrument.fcv-402",
+      "kind": "command",
+      "model_ref": "XMV(6)"
+    },
+    {
+      "id": "tep.signal.tt-502-to-tic-502",
+      "from_id": "tep.instrument.tt-502",
+      "to_id": "tep.instrument.tic-502",
+      "kind": "measurement",
+      "model_ref": "XMEAS(18)"
+    },
+    {
+      "id": "tep.signal.tic-502-to-fic-502",
+      "from_id": "tep.instrument.tic-502",
+      "to_id": "tep.instrument.fic-502",
+      "kind": "setpoint",
+      "model_ref": "CONTRL9 setpoint"
+    },
+    {
+      "id": "tep.signal.tep.point.feed-composition-a-to-fic-201",
+      "from_id": "tep.point.feed-composition-a",
+      "to_id": "tep.instrument.fic-201",
+      "kind": "analyzer_trim",
+      "model_ref": "CONTRL13 to CONTRL3 setpoint"
+    },
+    {
+      "id": "tep.signal.tep.point.feed-composition-d-to-fic-202",
+      "from_id": "tep.point.feed-composition-d",
+      "to_id": "tep.instrument.fic-202",
+      "kind": "analyzer_trim",
+      "model_ref": "CONTRL14 to CONTRL1 setpoint"
+    },
+    {
+      "id": "tep.signal.tep.point.feed-composition-e-to-fic-203",
+      "from_id": "tep.point.feed-composition-e",
+      "to_id": "tep.instrument.fic-203",
+      "kind": "analyzer_trim",
+      "model_ref": "CONTRL15 to CONTRL2 setpoint"
+    },
+    {
+      "id": "tep.signal.tep.point.purge-composition-b-to-fic-402",
+      "from_id": "tep.point.purge-composition-b",
+      "to_id": "tep.instrument.fic-402",
+      "kind": "analyzer_trim",
+      "model_ref": "CONTRL19 to CONTRL6 setpoint"
+    },
+    {
+      "id": "tep.signal.tep.point.product-composition-e-to-tic-502",
+      "from_id": "tep.point.product-composition-e",
+      "to_id": "tep.instrument.tic-502",
+      "kind": "analyzer_trim",
+      "model_ref": "CONTRL20 to CONTRL16 setpoint"
+    }
+  ]
+}
