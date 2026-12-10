@@ -33,7 +33,9 @@ The [reactor cooling plant records](plant/README.md) map the published signals t
 
 The [reactor cooling design basis](design/reactor-cooling-basis.md) checks the two runs against the model's cooling-water and coil-duty relationships and records which hydraulic and mechanical inputs we still need. Reproduce the check with `node design/reactor-cooling-check.mjs`.
 
-The first conceptual reactor cooling P&ID is **TEP-PID-001, revision 00**. The [editable DXF](drawings/TEP-PID-001.dxf) uses ISOCP lettering and named CAD groups that carry stable plant record IDs. The [A3 plot](drawings/TEP-PID-001.pdf) provides the fixed review copy. Pipe size, pipe class, and control-valve specification remain open.
+**TEP-PID-001, revision 01** is the conceptual reactor cooling P&ID. Its [editable DXF](drawings/TEP-PID-001.dxf) uses ISOCP lettering and CAD groups linked to plant record IDs. Review the [A4 plot](drawings/TEP-PID-001.pdf) alongside the design basis. Pipe size, pipe class, and control-valve specification remain open.
+
+**TEP-PID-000** is the shared drawing-set legend. Use its [A4 plot](drawings/TEP-PID-000.pdf) and [editable DXF](drawings/TEP-PID-000.dxf) for the equipment and instrumentation symbols, line styles, tag formats, and engineering units across TEP Twin sheets.
 
 ## License
 

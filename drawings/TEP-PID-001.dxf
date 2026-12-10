@@ -13,17 +13,17 @@ ANSI_1252
   9
 $EXTMIN
  10
-7.0
+5.9
  20
-7.0
+5.9
  30
 0.0
   9
 $EXTMAX
  10
-413.0
+291.1
  20
-290.0
+204.1
  30
 0.0
   9
@@ -437,7 +437,7 @@ $DIMJOGANG
   9
 $HANDSEED
   5
-11FA
+11E6
   0
 ENDSEC
   0
@@ -535,7 +535,7 @@ TABLE
   2
 VPORT
   5
-11C8
+11B4
 330
 0
 100
@@ -545,9 +545,9 @@ AcDbSymbolTable
   0
 VPORT
   5
-11C9
+11B5
 330
-11C8
+11B4
 100
 AcDbSymbolTableRecord
 100
@@ -565,9 +565,9 @@ AcDbViewportTableRecord
  21
 1.0
  12
-210.0
+148.50000000000003
  22
-148.5
+105.0
  13
 0.0
  23
@@ -593,7 +593,7 @@ AcDbViewportTableRecord
  37
 0.0
  40
-311.3
+218.02
  41
 1.6
  42
@@ -607,7 +607,7 @@ TABLE
   2
 LTYPE
   5
-11CA
+11B6
 330
 0
 100
@@ -617,9 +617,9 @@ AcDbSymbolTable
   0
 LTYPE
   5
-11CB
+11B7
 330
-11CA
+11B6
 100
 AcDbSymbolTableRecord
 100
@@ -639,9 +639,9 @@ ByBlock
   0
 LTYPE
   5
-11CC
+11B8
 330
-11CA
+11B6
 100
 AcDbSymbolTableRecord
 100
@@ -661,9 +661,9 @@ ByLayer
   0
 LTYPE
   5
-11CD
+11B9
 330
-11CA
+11B6
 100
 AcDbSymbolTableRecord
 100
@@ -683,9 +683,9 @@ Solid line
   0
 LTYPE
   5
-11CE
+11BA
 330
-11CA
+11B6
 100
 AcDbSymbolTableRecord
 100
@@ -701,13 +701,13 @@ Instrument signal
  73
 2
  40
-4.75
+2.55
  49
-3.2
+1.65
  74
 0
  49
--1.55
+-0.9
  74
 0
   0
@@ -717,7 +717,7 @@ TABLE
   2
 LAYER
   5
-11CF
+11BB
 330
 0
 100
@@ -727,9 +727,9 @@ AcDbSymbolTable
   0
 LAYER
   5
-11D0
+11BC
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
@@ -745,13 +745,13 @@ Continuous
 370
 -3
 390
-11C4
+11B0
   0
 LAYER
   5
-11D1
+11BD
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
@@ -769,13 +769,13 @@ Continuous
 370
 -3
 390
-11C4
+11B0
   0
 LAYER
   5
-11D2
+11BE
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
@@ -789,21 +789,21 @@ BORDER
   6
 Continuous
 370
-50
+40
 390
-11C4
+11B0
   0
 LAYER
   5
-11D3
+11BF
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-RULES
+RULE
  70
 0
  62
@@ -811,15 +811,37 @@ RULES
   6
 Continuous
 370
-18
+13
 390
-11C4
+11B0
   0
 LAYER
   5
-11D4
+11C0
 330
-11CF
+11BB
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+PIPE_CW
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+32
+390
+11B0
+  0
+LAYER
+  5
+11C1
+330
+11BB
 100
 AcDbSymbolTableRecord
 100
@@ -833,21 +855,21 @@ EQUIPMENT
   6
 Continuous
 370
-45
+25
 390
-11C4
+11B0
   0
 LAYER
   5
-11D5
+11C2
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-COOLING_WATER
+INSTRUMENT
  70
 0
  62
@@ -855,43 +877,21 @@ COOLING_WATER
   6
 Continuous
 370
-50
+18
 390
-11C4
+11B0
   0
 LAYER
   5
-11D6
+11C3
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-INSTRUMENTS
- 70
-0
- 62
-7
-  6
-Continuous
-370
-30
-390
-11C4
-  0
-LAYER
-  5
-11D7
-330
-11CF
-100
-AcDbSymbolTableRecord
-100
-AcDbLayerTableRecord
-  2
-SIGNALS
+SIGNAL
  70
 0
  62
@@ -899,15 +899,15 @@ SIGNALS
   6
 TEP_SIGNAL
 370
-22
+14
 390
-11C4
+11B0
   0
 LAYER
   5
-11D8
+11C4
 330
-11CF
+11BB
 100
 AcDbSymbolTableRecord
 100
@@ -921,9 +921,9 @@ LETTERING
   6
 Continuous
 370
-22
+18
 390
-11C4
+11B0
   0
 ENDTAB
   0
@@ -931,7 +931,7 @@ TABLE
   2
 STYLE
   5
-11D9
+11C5
 330
 0
 100
@@ -941,9 +941,9 @@ AcDbSymbolTable
   0
 STYLE
   5
-11DA
+11C6
 330
-11D9
+11C5
 100
 AcDbSymbolTableRecord
 100
@@ -975,9 +975,9 @@ CADCraft Stroke
   0
 STYLE
   5
-11DB
+11C7
 330
-11D9
+11C5
 100
 AcDbSymbolTableRecord
 100
@@ -1007,7 +1007,7 @@ TABLE
   2
 VIEW
   5
-11DC
+11C8
 330
 0
 100
@@ -1021,7 +1021,7 @@ TABLE
   2
 UCS
   5
-11DD
+11C9
 330
 0
 100
@@ -1035,7 +1035,7 @@ TABLE
   2
 APPID
   5
-11DE
+11CA
 330
 0
 100
@@ -1045,9 +1045,9 @@ AcDbSymbolTable
   0
 APPID
   5
-11DF
+11CB
 330
-11DE
+11CA
 100
 AcDbSymbolTableRecord
 100
@@ -1059,9 +1059,9 @@ ACAD
   0
 APPID
   5
-11E0
+11CC
 330
-11DE
+11CA
 100
 AcDbSymbolTableRecord
 100
@@ -1073,9 +1073,9 @@ CADCRAFT
   0
 APPID
   5
-11E1
+11CD
 330
-11DE
+11CA
 100
 AcDbSymbolTableRecord
 100
@@ -1087,9 +1087,9 @@ AcadAnnotative
   0
 APPID
   5
-11E2
+11CE
 330
-11DE
+11CA
 100
 AcDbSymbolTableRecord
 100
@@ -1101,9 +1101,9 @@ AcCmTransparency
   0
 APPID
   5
-11E3
+11CF
 330
-11DE
+11CA
 100
 AcDbSymbolTableRecord
 100
@@ -1119,7 +1119,7 @@ TABLE
   2
 DIMSTYLE
   5
-11E4
+11D0
 330
 0
 100
@@ -1133,9 +1133,9 @@ AcDbDimStyleTable
   0
 DIMSTYLE
 105
-11E5
+11D1
 330
-11E4
+11D0
 100
 AcDbSymbolTableRecord
 100
@@ -1229,7 +1229,7 @@ Standard
 285
 0
 340
-11DA
+11C6
  49
 1.0
  50
@@ -1265,9 +1265,9 @@ Standard
   0
 DIMSTYLE
 105
-11E6
+11D2
 330
-11E4
+11D0
 100
 AcDbSymbolTableRecord
 100
@@ -1361,7 +1361,7 @@ ISO-25
 285
 0
 340
-11DA
+11C6
  49
 1.0
  50
@@ -1401,7 +1401,7 @@ TABLE
   2
 BLOCK_RECORD
   5
-11E7
+11D3
 330
 0
 100
@@ -1411,9 +1411,9 @@ AcDbSymbolTable
   0
 BLOCK_RECORD
   5
-11A4
+1190
 330
-11E7
+11D3
 100
 AcDbSymbolTableRecord
 100
@@ -1421,13 +1421,13 @@ AcDbBlockTableRecord
   2
 *Model_Space
 340
-11C5
+11B1
   0
 BLOCK_RECORD
   5
-11A5
+1191
 330
-11E7
+11D3
 100
 AcDbSymbolTableRecord
 100
@@ -1435,13 +1435,13 @@ AcDbBlockTableRecord
   2
 *Paper_Space
 340
-11C6
+11B2
   0
 BLOCK_RECORD
   5
-11A6
+1192
 330
-11E7
+11D3
 100
 AcDbSymbolTableRecord
 100
@@ -1449,7 +1449,7 @@ AcDbBlockTableRecord
   2
 *Paper_Space0
 340
-11C7
+11B3
   0
 ENDTAB
   0
@@ -1461,9 +1461,9 @@ BLOCKS
   0
 BLOCK
   5
-11E8
+11D4
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -1487,9 +1487,9 @@ AcDbBlockBegin
   0
 ENDBLK
   5
-11E9
+11D5
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -1499,9 +1499,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-11EA
+11D6
 330
-11A5
+1191
 100
 AcDbEntity
  67
@@ -1527,9 +1527,9 @@ AcDbBlockBegin
   0
 ENDBLK
   5
-11EB
+11D7
 330
-11A5
+1191
 100
 AcDbEntity
  67
@@ -1541,9 +1541,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-11EC
+11D8
 330
-11A6
+1192
 100
 AcDbEntity
  67
@@ -1569,9 +1569,9 @@ AcDbBlockBegin
   0
 ENDBLK
   5
-11ED
+11D9
 330
-11A6
+1192
 100
 AcDbEntity
  67
@@ -1591,7 +1591,7 @@ LWPOLYLINE
   5
 100
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -1603,27 +1603,27 @@ AcDbPolyline
  70
 1
  10
-7.0
+5.9
  20
-7.0
+5.9
  10
-413.0
+291.1
  20
-7.0
+5.9
  10
-413.0
+291.1
  20
-290.0
+204.1
  10
-7.0
+5.9
  20
-290.0
+204.1
   0
 LWPOLYLINE
   5
 101
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -1635,43 +1635,43 @@ AcDbPolyline
  70
 1
  10
-13.0
+9.0
  20
-13.0
+9.0
  10
-407.0
+288.0
  20
-13.0
+9.0
  10
-407.0
+288.0
  20
-284.0
+201.0
  10
-13.0
+9.0
  20
-284.0
+201.0
   0
 LINE
   5
 102
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+BORDER
 100
 AcDbLine
  10
-79.0
+9.0
  20
-7.0
+30.0
  30
 0.0
  11
-79.0
+288.0
  21
-13.0
+30.0
  31
 0.0
   0
@@ -1679,23 +1679,23 @@ LINE
   5
 103
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-79.0
+43.875
  20
-284.0
+5.9
  30
 0.0
  11
-79.0
+43.875
  21
-290.0
+9.0
  31
 0.0
   0
@@ -1703,23 +1703,23 @@ LINE
   5
 104
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-145.0
+43.875
  20
-7.0
+201.0
  30
 0.0
  11
-145.0
+43.875
  21
-13.0
+204.1
  31
 0.0
   0
@@ -1727,23 +1727,23 @@ LINE
   5
 105
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-145.0
+78.75
  20
-284.0
+5.9
  30
 0.0
  11
-145.0
+78.75
  21
-290.0
+9.0
  31
 0.0
   0
@@ -1751,23 +1751,23 @@ LINE
   5
 106
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-211.0
+78.75
  20
-7.0
+201.0
  30
 0.0
  11
-211.0
+78.75
  21
-13.0
+204.1
  31
 0.0
   0
@@ -1775,23 +1775,23 @@ LINE
   5
 107
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-211.0
+113.625
  20
-284.0
+5.9
  30
 0.0
  11
-211.0
+113.625
  21
-290.0
+9.0
  31
 0.0
   0
@@ -1799,23 +1799,23 @@ LINE
   5
 108
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-277.0
+113.625
  20
-7.0
+201.0
  30
 0.0
  11
-277.0
+113.625
  21
-13.0
+204.1
  31
 0.0
   0
@@ -1823,23 +1823,23 @@ LINE
   5
 109
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-277.0
+148.5
  20
-284.0
+5.9
  30
 0.0
  11
-277.0
+148.5
  21
-290.0
+9.0
  31
 0.0
   0
@@ -1847,23 +1847,23 @@ LINE
   5
 10A
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-343.0
+148.5
  20
-7.0
+201.0
  30
 0.0
  11
-343.0
+148.5
  21
-13.0
+204.1
  31
 0.0
   0
@@ -1871,23 +1871,23 @@ LINE
   5
 10B
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-343.0
+183.375
  20
-284.0
+5.9
  30
 0.0
  11
-343.0
+183.375
  21
-290.0
+9.0
  31
 0.0
   0
@@ -1895,23 +1895,23 @@ LINE
   5
 10C
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-7.0
+183.375
  20
-80.0
+201.0
  30
 0.0
  11
-13.0
+183.375
  21
-80.0
+204.1
  31
 0.0
   0
@@ -1919,23 +1919,23 @@ LINE
   5
 10D
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-407.0
+218.25
  20
-80.0
+5.9
  30
 0.0
  11
-413.0
+218.25
  21
-80.0
+9.0
  31
 0.0
   0
@@ -1943,23 +1943,23 @@ LINE
   5
 10E
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-7.0
+218.25
  20
-148.5
+201.0
  30
 0.0
  11
-13.0
+218.25
  21
-148.5
+204.1
  31
 0.0
   0
@@ -1967,23 +1967,23 @@ LINE
   5
 10F
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-407.0
+253.125
  20
-148.5
+5.9
  30
 0.0
  11
-413.0
+253.125
  21
-148.5
+9.0
  31
 0.0
   0
@@ -1991,23 +1991,23 @@ LINE
   5
 110
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-7.0
+253.125
  20
-217.0
+201.0
  30
 0.0
  11
-13.0
+253.125
  21
-217.0
+204.1
  31
 0.0
   0
@@ -2015,201 +2015,151 @@ LINE
   5
 111
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-407.0
+5.9
  20
-217.0
+57.0
  30
 0.0
  11
-413.0
+9.0
  21
-217.0
+57.0
  31
 0.0
   0
-TEXT
+LINE
   5
 112
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-45.2
+288.0
  20
-285.9
+57.0
  30
 0.0
- 40
-2.4
-  1
-1
-  7
-ISO_LETTERING
- 72
-1
  11
-46.0
+291.1
  21
-285.9
+57.0
  31
 0.0
-100
-AcDbText
   0
-TEXT
+LINE
   5
 113
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-45.2
+5.9
  20
-8.8
+105.0
  30
 0.0
- 40
-2.4
-  1
-1
-  7
-ISO_LETTERING
- 72
-1
  11
-46.0
+9.0
  21
-8.8
+105.0
  31
 0.0
-100
-AcDbText
   0
-TEXT
+LINE
   5
 114
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-111.2
+288.0
  20
-285.9
+105.0
  30
 0.0
- 40
-2.4
-  1
-2
-  7
-ISO_LETTERING
- 72
-1
  11
-112.0
+291.1
  21
-285.9
+105.0
  31
 0.0
-100
-AcDbText
   0
-TEXT
+LINE
   5
 115
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-111.2
+5.9
  20
-8.8
+153.0
  30
 0.0
- 40
-2.4
-  1
-2
-  7
-ISO_LETTERING
- 72
-1
  11
-112.0
+9.0
  21
-8.8
+153.0
  31
 0.0
-100
-AcDbText
   0
-TEXT
+LINE
   5
 116
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-177.2
+288.0
  20
-285.9
+153.0
  30
 0.0
- 40
-2.4
-  1
-3
-  7
-ISO_LETTERING
- 72
-1
  11
-178.0
+291.1
  21
-285.9
+153.0
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
 117
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2217,23 +2167,23 @@ LETTERING
 100
 AcDbText
  10
-177.2
+25.8875
  20
-8.8
+6.55
  30
 0.0
  40
-2.4
+1.65
   1
-3
+1
   7
 ISO_LETTERING
  72
 1
  11
-178.0
+26.4375
  21
-8.8
+6.55
  31
 0.0
 100
@@ -2243,7 +2193,7 @@ TEXT
   5
 118
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2251,23 +2201,23 @@ LETTERING
 100
 AcDbText
  10
-243.2
+25.8875
  20
-285.9
+201.8
  30
 0.0
  40
-2.4
+1.65
   1
-4
+1
   7
 ISO_LETTERING
  72
 1
  11
-244.0
+26.4375
  21
-285.9
+201.8
  31
 0.0
 100
@@ -2277,7 +2227,7 @@ TEXT
   5
 119
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2285,23 +2235,23 @@ LETTERING
 100
 AcDbText
  10
-243.2
+60.7625
  20
-8.8
+6.55
  30
 0.0
  40
-2.4
+1.65
   1
-4
+2
   7
 ISO_LETTERING
  72
 1
  11
-244.0
+61.3125
  21
-8.8
+6.55
  31
 0.0
 100
@@ -2311,7 +2261,7 @@ TEXT
   5
 11A
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2319,23 +2269,23 @@ LETTERING
 100
 AcDbText
  10
-309.2
+60.7625
  20
-285.9
+201.8
  30
 0.0
  40
-2.4
+1.65
   1
-5
+2
   7
 ISO_LETTERING
  72
 1
  11
-310.0
+61.3125
  21
-285.9
+201.8
  31
 0.0
 100
@@ -2345,7 +2295,7 @@ TEXT
   5
 11B
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2353,23 +2303,23 @@ LETTERING
 100
 AcDbText
  10
-309.2
+95.6375
  20
-8.8
+6.55
  30
 0.0
  40
-2.4
+1.65
   1
-5
+3
   7
 ISO_LETTERING
  72
 1
  11
-310.0
+96.1875
  21
-8.8
+6.55
  31
 0.0
 100
@@ -2379,7 +2329,7 @@ TEXT
   5
 11C
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2387,23 +2337,23 @@ LETTERING
 100
 AcDbText
  10
-374.2
+95.6375
  20
-285.9
+201.8
  30
 0.0
  40
-2.4
+1.65
   1
-6
+3
   7
 ISO_LETTERING
  72
 1
  11
-375.0
+96.1875
  21
-285.9
+201.8
  31
 0.0
 100
@@ -2413,7 +2363,7 @@ TEXT
   5
 11D
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2421,23 +2371,23 @@ LETTERING
 100
 AcDbText
  10
-374.2
+130.5125
  20
-8.8
+6.55
  30
 0.0
  40
-2.4
+1.65
   1
-6
+4
   7
 ISO_LETTERING
  72
 1
  11
-375.0
+131.0625
  21
-8.8
+6.55
  31
 0.0
 100
@@ -2447,7 +2397,7 @@ TEXT
   5
 11E
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2455,23 +2405,23 @@ LETTERING
 100
 AcDbText
  10
-8.95
+130.5125
  20
-250.0
+201.8
  30
 0.0
  40
-2.25
+1.65
   1
-A
+4
   7
 ISO_LETTERING
  72
 1
  11
-9.7
+131.0625
  21
-250.0
+201.8
  31
 0.0
 100
@@ -2481,7 +2431,7 @@ TEXT
   5
 11F
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2489,23 +2439,23 @@ LETTERING
 100
 AcDbText
  10
-409.35
+165.3875
  20
-250.0
+6.55
  30
 0.0
  40
-2.25
+1.65
   1
-A
+5
   7
 ISO_LETTERING
  72
 1
  11
-410.1
+165.9375
  21
-250.0
+6.55
  31
 0.0
 100
@@ -2515,7 +2465,7 @@ TEXT
   5
 120
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2523,23 +2473,23 @@ LETTERING
 100
 AcDbText
  10
-8.95
+165.3875
  20
-182.0
+201.8
  30
 0.0
  40
-2.25
+1.65
   1
-B
+5
   7
 ISO_LETTERING
  72
 1
  11
-9.7
+165.9375
  21
-182.0
+201.8
  31
 0.0
 100
@@ -2549,7 +2499,7 @@ TEXT
   5
 121
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2557,23 +2507,23 @@ LETTERING
 100
 AcDbText
  10
-409.35
+200.2625
  20
-182.0
+6.55
  30
 0.0
  40
-2.25
+1.65
   1
-B
+6
   7
 ISO_LETTERING
  72
 1
  11
-410.1
+200.8125
  21
-182.0
+6.55
  31
 0.0
 100
@@ -2583,7 +2533,7 @@ TEXT
   5
 122
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2591,23 +2541,23 @@ LETTERING
 100
 AcDbText
  10
-8.95
+200.2625
  20
-113.0
+201.8
  30
 0.0
  40
-2.25
+1.65
   1
-C
+6
   7
 ISO_LETTERING
  72
 1
  11
-9.7
+200.8125
  21
-113.0
+201.8
  31
 0.0
 100
@@ -2617,7 +2567,7 @@ TEXT
   5
 123
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2625,23 +2575,23 @@ LETTERING
 100
 AcDbText
  10
-409.35
+235.1375
  20
-113.0
+6.55
  30
 0.0
  40
-2.25
+1.65
   1
-C
+7
   7
 ISO_LETTERING
  72
 1
  11
-410.1
+235.6875
  21
-113.0
+6.55
  31
 0.0
 100
@@ -2651,7 +2601,7 @@ TEXT
   5
 124
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2659,23 +2609,23 @@ LETTERING
 100
 AcDbText
  10
-8.95
+235.1375
  20
-46.0
+201.8
  30
 0.0
  40
-2.25
+1.65
   1
-D
+7
   7
 ISO_LETTERING
  72
 1
  11
-9.7
+235.6875
  21
-46.0
+201.8
  31
 0.0
 100
@@ -2685,7 +2635,7 @@ TEXT
   5
 125
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -2693,13 +2643,81 @@ LETTERING
 100
 AcDbText
  10
-409.35
+270.0125
  20
-46.0
+6.55
  30
 0.0
  40
-2.25
+1.65
+  1
+8
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+270.5625
+ 21
+6.55
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+126
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+270.0125
+ 20
+201.8
+ 30
+0.0
+ 40
+1.65
+  1
+8
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+270.5625
+ 21
+201.8
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+127
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+6.88
+ 20
+33.0
+ 30
+0.0
+ 40
+1.65
   1
 D
   7
@@ -2707,9 +2725,247 @@ ISO_LETTERING
  72
 1
  11
-410.1
+7.43
  21
-46.0
+33.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+128
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+289.05
+ 20
+33.0
+ 30
+0.0
+ 40
+1.65
+  1
+D
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+289.6
+ 21
+33.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+129
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+6.88
+ 20
+81.0
+ 30
+0.0
+ 40
+1.65
+  1
+C
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+7.43
+ 21
+81.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12A
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+289.05
+ 20
+81.0
+ 30
+0.0
+ 40
+1.65
+  1
+C
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+289.6
+ 21
+81.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12B
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+6.88
+ 20
+129.0
+ 30
+0.0
+ 40
+1.65
+  1
+B
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+7.43
+ 21
+129.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12C
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+289.05
+ 20
+129.0
+ 30
+0.0
+ 40
+1.65
+  1
+B
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+289.6
+ 21
+129.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12D
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+6.88
+ 20
+177.0
+ 30
+0.0
+ 40
+1.65
+  1
+A
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+7.43
+ 21
+177.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12E
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+289.05
+ 20
+177.0
+ 30
+0.0
+ 40
+1.65
+  1
+A
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+289.6
+ 21
+177.0
  31
 0.0
 100
@@ -2717,241 +2973,25 @@ AcDbText
   0
 LINE
   5
-126
-330
-11A4
-100
-AcDbEntity
-  8
-BORDER
-100
-AcDbLine
- 10
-13.0
- 20
-259.0
- 30
-0.0
- 11
-407.0
- 21
-259.0
- 31
-0.0
-  0
-LINE
-  5
-127
-330
-11A4
-100
-AcDbEntity
-  8
-BORDER
-100
-AcDbLine
- 10
-13.0
- 20
-52.0
- 30
-0.0
- 11
-407.0
- 21
-52.0
- 31
-0.0
-  0
-LINE
-  5
-128
-330
-11A4
-100
-AcDbEntity
-  8
-BORDER
-100
-AcDbLine
- 10
-305.0
- 20
-52.0
- 30
-0.0
- 11
-305.0
- 21
-259.0
- 31
-0.0
-  0
-LINE
-  5
-129
-330
-11A4
-100
-AcDbEntity
-  8
-BORDER
-100
-AcDbLine
- 10
-197.0
- 20
-13.0
- 30
-0.0
- 11
-197.0
- 21
-52.0
- 31
-0.0
-  0
-LINE
-  5
-12A
-330
-11A4
-100
-AcDbEntity
-  8
-BORDER
-100
-AcDbLine
- 10
-340.0
- 20
-13.0
- 30
-0.0
- 11
-340.0
- 21
-52.0
- 31
-0.0
-  0
-LINE
-  5
-12B
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-13.0
- 20
-43.0
- 30
-0.0
- 11
-197.0
- 21
-43.0
- 31
-0.0
-  0
-LINE
-  5
-12C
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-13.0
- 20
-35.0
- 30
-0.0
- 11
-197.0
- 21
-35.0
- 31
-0.0
-  0
-LINE
-  5
-12D
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-13.0
- 20
-25.0
- 30
-0.0
- 11
-197.0
- 21
-25.0
- 31
-0.0
-  0
-LINE
-  5
-12E
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-30.0
- 20
-25.0
- 30
-0.0
- 11
-30.0
- 21
-43.0
- 31
-0.0
-  0
-LINE
-  5
 12F
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-65.0
+103.0
  20
-25.0
+9.0
  30
 0.0
  11
-65.0
+103.0
  21
-43.0
+30.0
  31
 0.0
   0
@@ -2959,23 +2999,23 @@ LINE
   5
 130
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-197.0
+169.0
  20
-29.0
+9.0
  30
 0.0
  11
-340.0
+169.0
  21
-29.0
+30.0
  31
 0.0
   0
@@ -2983,23 +3023,23 @@ LINE
   5
 131
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-340.0
+248.0
  20
-33.0
+9.0
  30
 0.0
  11
-407.0
+248.0
  21
-33.0
+30.0
  31
 0.0
   0
@@ -3007,23 +3047,23 @@ LINE
   5
 132
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-340.0
+9.0
  20
-23.0
+22.8
  30
 0.0
  11
-407.0
+169.0
  21
-23.0
+22.8
  31
 0.0
   0
@@ -3031,23 +3071,23 @@ LINE
   5
 133
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-362.0
+9.0
  20
-13.0
+17.0
  30
 0.0
  11
-362.0
+103.0
  21
-33.0
+17.0
  31
 0.0
   0
@@ -3055,151 +3095,127 @@ LINE
   5
 134
 330
-11A4
+1190
 100
 AcDbEntity
   8
-RULES
+RULE
 100
 AcDbLine
  10
-385.0
+9.0
  20
-13.0
+12.6
  30
 0.0
  11
-385.0
+103.0
  21
-33.0
+12.6
  31
 0.0
   0
-TEXT
+LINE
   5
 135
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-21.0
+169.0
  20
-273.0
+16.0
  30
 0.0
- 40
-5.0
-  1
-PIPING & INSTRUMENTATION DIAGRAM
-  7
-ISO_LETTERING
-100
-AcDbText
+ 11
+288.0
+ 21
+16.0
+ 31
+0.0
   0
-TEXT
+LINE
   5
 136
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-21.0
+248.0
  20
-264.0
+23.0
  30
 0.0
- 40
-2.9
-  1
-TENNESSEE EASTMAN PROCESS  /  REACTOR COOLING WATER
-  7
-ISO_LETTERING
-100
-AcDbText
+ 11
+288.0
+ 21
+23.0
+ 31
+0.0
   0
-TEXT
+LINE
   5
 137
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-365.4533333333333
+25.0
  20
-272.5
+9.0
  30
 0.0
- 40
-3.7
-  1
-CONCEPTUAL
-  7
-ISO_LETTERING
- 72
-2
  11
-399.0
+25.0
  21
-272.5
+22.8
  31
 0.0
-100
-AcDbText
   0
-TEXT
+LINE
   5
 138
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+RULE
 100
-AcDbText
+AcDbLine
  10
-328.1666666666667
+51.0
  20
-264.0
+9.0
  30
 0.0
- 40
-2.5
-  1
-TEP TWIN  /  OPEN REFERENCE PLANT
-  7
-ISO_LETTERING
- 72
-2
  11
-399.0
+51.0
  21
-264.0
+22.8
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
 139
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3207,13 +3223,13 @@ LETTERING
 100
 AcDbText
  10
-19.0
+11.5
  20
-46.1
+25.6
  30
 0.0
  40
-2.9
+1.85
   1
 REVISION RECORD
   7
@@ -3225,7 +3241,7 @@ TEXT
   5
 13A
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3233,15 +3249,15 @@ LETTERING
 100
 AcDbText
  10
-21.0
+107.0
  20
-38.0
+25.6
  30
 0.0
  40
-2.2
+1.85
   1
-REV
+REFERENCE
   7
 ISO_LETTERING
 100
@@ -3251,7 +3267,7 @@ TEXT
   5
 13B
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3259,15 +3275,15 @@ LETTERING
 100
 AcDbText
  10
-36.0
+12.0
  20
-38.0
+19.0
  30
 0.0
  40
-2.2
+1.8
   1
-DATE
+01
   7
 ISO_LETTERING
 100
@@ -3277,7 +3293,7 @@ TEXT
   5
 13C
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3285,65 +3301,13 @@ LETTERING
 100
 AcDbText
  10
-70.0
+28.0
  20
-38.0
+19.0
  30
 0.0
  40
-2.2
-  1
-DESCRIPTION
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-13D
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-21.0
- 20
-29.1
- 30
-0.0
- 40
-2.6
-  1
-00
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-13E
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-36.0
- 20
-29.1
- 30
-0.0
- 40
-2.6
+1.65
   1
 2026-12-09
   7
@@ -3353,9 +3317,9 @@ AcDbText
   0
 TEXT
   5
-13F
+13D
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3363,15 +3327,15 @@ LETTERING
 100
 AcDbText
  10
-70.0
+53.0
  20
-29.1
+19.0
  30
 0.0
  40
-2.6
+1.5
   1
-INITIAL CONCEPTUAL ISSUE
+DRAFTING FORMAT / LEGEND
   7
 ISO_LETTERING
 100
@@ -3379,9 +3343,9 @@ AcDbText
   0
 TEXT
   5
-140
+13E
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3389,221 +3353,13 @@ LETTERING
 100
 AcDbText
  10
-20.0
+12.0
  20
-17.8
+14.0
  30
 0.0
  40
-2.5
-  1
-BASIS   TEP TWIN / REACTOR COOLING DESIGN BASIS
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-141
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-205.0
- 20
-44.0
- 30
-0.0
- 40
-5.7
-  1
-TEP TWIN
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-142
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-205.0
- 20
-34.0
- 30
-0.0
- 40
-4.2
-  1
-REACTOR COOLING WATER
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-143
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-205.0
- 20
-22.5
- 30
-0.0
- 40
-2.8
-  1
-P&ID  /  REACTOR R-101
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-144
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-205.0
- 20
-16.6
- 30
-0.0
- 40
-2.6
-  1
-ISSUE   CONCEPTUAL - NOT FOR CONSTRUCTION
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-145
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-345.0
- 20
-46.0
- 30
-0.0
- 40
-2.2
-  1
-DRAWING NO.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-146
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-345.0
- 20
-37.0
- 30
-0.0
- 40
-4.6
-  1
-TEP-PID-001
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-147
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-345.0
- 20
-26.4
- 30
-0.0
- 40
-2.15
-  1
-REV
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-148
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-345.0
- 20
-16.4
- 30
-0.0
- 40
-2.7
+1.6
   1
 00
   7
@@ -3613,9 +3369,9 @@ AcDbText
   0
 TEXT
   5
-149
+13F
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3623,15 +3379,275 @@ LETTERING
 100
 AcDbText
  10
-368.0
+28.0
  20
-26.4
+14.0
  30
 0.0
  40
-2.15
+1.6
   1
-SHEET
+2026-12-09
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+140
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+53.0
+ 20
+14.0
+ 30
+0.0
+ 40
+1.5
+  1
+INITIAL CONCEPTUAL ISSUE
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+141
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+12.0
+ 20
+9.9
+ 30
+0.0
+ 40
+1.45
+  1
+REV
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+142
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+28.0
+ 20
+9.9
+ 30
+0.0
+ 40
+1.45
+  1
+DATE
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+143
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+53.0
+ 20
+9.9
+ 30
+0.0
+ 40
+1.45
+  1
+DESCRIPTION
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+144
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+107.0
+ 20
+18.7
+ 30
+0.0
+ 40
+1.65
+  1
+TEP-PID-000   LEGEND
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+145
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+107.0
+ 20
+14.5
+ 30
+0.0
+ 40
+1.65
+  1
+REACTOR COOLING DESIGN BASIS
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+146
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+172.0
+ 20
+25.6
+ 30
+0.0
+ 40
+1.85
+  1
+TEP TWIN  /  TENNESSEE EASTMAN PROCESS
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+147
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+172.0
+ 20
+19.0
+ 30
+0.0
+ 40
+2.65
+  1
+REACTOR COOLING WATER P&ID
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+148
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+172.0
+ 20
+11.1
+ 30
+0.0
+ 40
+1.7
+  1
+CONCEPTUAL - NOT FOR CONSTRUCTION
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+149
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+250.0
+ 20
+26.1
+ 30
+0.0
+ 40
+1.45
+  1
+DRAWING NO.
   7
 ISO_LETTERING
 100
@@ -3641,7 +3657,7 @@ TEXT
   5
 14A
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3649,15 +3665,15 @@ LETTERING
 100
 AcDbText
  10
-368.0
+250.0
  20
-16.4
+18.3
  30
 0.0
  40
-2.7
+2.75
   1
-1 OF 1
+TEP-PID-001
   7
 ISO_LETTERING
 100
@@ -3667,7 +3683,7 @@ TEXT
   5
 14B
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3675,15 +3691,15 @@ LETTERING
 100
 AcDbText
  10
-390.0
+250.0
  20
-26.4
+11.1
  30
 0.0
  40
-2.15
+1.72
   1
-SCALE
+REV 01    NTS    A4
   7
 ISO_LETTERING
 100
@@ -3693,7 +3709,7 @@ TEXT
   5
 14C
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3701,15 +3717,15 @@ LETTERING
 100
 AcDbText
  10
-390.0
+211.0
  20
-16.4
+192.7
  30
 0.0
  40
-2.7
+2.35
   1
-NTS
+NOTES
   7
 ISO_LETTERING
 100
@@ -3719,7 +3735,135 @@ LINE
   5
 14D
 330
-11A4
+1190
+100
+AcDbEntity
+  8
+RULE
+100
+AcDbLine
+ 10
+211.0
+ 20
+190.6
+ 30
+0.0
+ 11
+281.0
+ 21
+190.6
+ 31
+0.0
+  0
+TEXT
+  5
+14E
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+211.0
+ 20
+185.0
+ 30
+0.0
+ 40
+1.72
+  1
+1  SYMBOLS AND UNITS: SEE TEP-PID-000.
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+14F
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+211.0
+ 20
+180.8
+ 30
+0.0
+ 40
+1.72
+  1
+2  LINE SIZE AND CLASS OPEN.
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+150
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+211.0
+ 20
+176.6
+ 30
+0.0
+ 40
+1.72
+  1
+3  TCV-102 SPECIFICATION AND FAIL ACTION OPEN.
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+151
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+211.0
+ 20
+172.4
+ 30
+0.0
+ 40
+1.72
+  1
+4  UTILITY PRESSURES AND COIL DP OPEN.
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+LINE
+  5
+152
+330
+1190
 100
 AcDbEntity
   8
@@ -3727,23 +3871,23 @@ EQUIPMENT
 100
 AcDbLine
  10
-119.0
+114.0
  20
-111.0
+88.0
  30
 0.0
  11
-119.0
+114.0
  21
-177.0
+126.0
  31
 0.0
   0
 LINE
   5
-14E
+153
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3751,23 +3895,23 @@ EQUIPMENT
 100
 AcDbLine
  10
-183.0
+151.0
  20
-111.0
+88.0
  30
 0.0
  11
-183.0
+151.0
  21
-177.0
+126.0
  31
 0.0
   0
 ARC
   5
-14F
+154
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3775,25 +3919,25 @@ EQUIPMENT
 100
 AcDbCircle
  10
-151.0
+132.5
  20
-135.95454545454544
+101.49919354838704
  30
 0.0
  40
-52.045454545454554
+30.700806451612948
 100
 AcDbArc
  50
-52.059184383026924
+52.94437875822519
  51
-127.94081561697308
+127.05562124177483
   0
 ARC
   5
-150
+155
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3801,25 +3945,25 @@ EQUIPMENT
 100
 AcDbCircle
  10
-151.0
+132.5
  20
-152.04545454545456
+111.07692307692308
  30
 0.0
  40
-52.045454545454554
+29.57692307692308
 100
 AcDbArc
  50
-232.05918438302692
+231.28201164861056
  51
-307.94081561697305
+308.7179883513894
   0
 LWPOLYLINE
   5
-151
+156
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3831,59 +3975,59 @@ AcDbPolyline
  70
 0
  10
-119.0
+114.0
  20
-154.0
+113.0
  10
-129.0
+120.0
  20
-154.0
+113.0
  10
-129.0
+120.0
  20
-168.0
+120.0
  10
-141.0
+126.5
  20
-168.0
+120.0
  10
-141.0
+126.5
  20
-132.0
+97.0
  10
-153.0
+133.5
  20
-132.0
+97.0
  10
-153.0
+133.5
  20
-168.0
+120.0
  10
-165.0
+140.5
  20
-168.0
+120.0
  10
-165.0
+140.5
  20
-132.0
+100.0
  10
-176.0
+146.0
  20
-132.0
+100.0
  10
-176.0
+146.0
  20
-127.0
+96.0
  10
-183.0
+151.0
  20
-127.0
+96.0
   0
 TEXT
   5
-152
+157
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -3891,13 +4035,13 @@ LETTERING
 100
 AcDbText
  10
-139.56
+125.02
  20
-90.0
+70.7
  30
 0.0
  40
-5.2
+3.4
   1
 R-101
   7
@@ -3905,175 +4049,11 @@ ISO_LETTERING
  72
 1
  11
-151.0
+132.5
  21
-90.0
+70.7
  31
 0.0
-100
-AcDbText
-  0
-TEXT
-  5
-153
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-139.40666666666667
- 20
-81.0
- 30
-0.0
- 40
-3.7
-  1
-REACTOR
-  7
-ISO_LETTERING
- 72
-1
- 11
-151.0
- 21
-81.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-154
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-108.00000000000003
- 20
-72.5
- 30
-0.0
- 40
-2.5
-  1
-PROCESS CONNECTIONS OUTSIDE SHEET SCOPE
-  7
-ISO_LETTERING
- 72
-1
- 11
-151.0
- 21
-72.5
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-155
-330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
-100
-AcDbPolyline
- 90
-5
- 70
-1
- 10
-24.0
- 20
-148.0
- 10
-48.0
- 20
-148.0
- 10
-54.0
- 20
-154.0
- 10
-48.0
- 20
-160.0
- 10
-24.0
- 20
-160.0
-  0
-TEXT
-  5
-156
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-32.693333333333335
- 20
-152.25
- 30
-0.0
- 40
-3.4
-  1
-CWS
-  7
-ISO_LETTERING
- 72
-1
- 11
-37.0
- 21
-152.25
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-157
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-24.0
- 20
-165.4
- 30
-0.0
- 40
-2.55
-  1
-COOLING WATER SUPPLY
-  7
-ISO_LETTERING
 100
 AcDbText
   0
@@ -4081,167 +4061,103 @@ LINE
   5
 158
 330
-11A4
+1190
 100
 AcDbEntity
   8
-COOLING_WATER
+RULE
 100
 AcDbLine
  10
-54.0
+126.0
  20
-154.0
+69.2
  30
 0.0
  11
-119.0
+139.0
  21
-154.0
+69.2
  31
 0.0
   0
-LWPOLYLINE
+TEXT
   5
 159
 330
-11A4
+1190
 100
 AcDbEntity
   8
-COOLING_WATER
+LETTERING
 100
-AcDbPolyline
- 90
-3
- 70
-0
+AcDbText
  10
-80.0
+107.27333333333333
  20
-155.72
- 10
-84.0
- 20
-154.0
- 10
-80.0
- 20
-152.28
+64.6
+ 30
+0.0
+ 40
+2.15
+  1
+REACTOR WITH COOLING BUNDLE
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+132.5
+ 21
+64.6
+ 31
+0.0
+100
+AcDbText
   0
-LINE
+TEXT
   5
 15A
 330
-11A4
+1190
 100
 AcDbEntity
   8
-COOLING_WATER
+LETTERING
 100
-AcDbLine
+AcDbText
  10
-183.0
+117.74166666666667
  20
-127.0
+59.8
  30
 0.0
+ 40
+1.75
+  1
+COOLING CIRCUIT ONLY
+  7
+ISO_LETTERING
+ 72
+1
  11
-248.0
+132.5
  21
-127.0
+59.8
  31
 0.0
+100
+AcDbText
   0
 LWPOLYLINE
   5
 15B
 330
-11A4
+1190
 100
 AcDbEntity
   8
-COOLING_WATER
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-197.0
- 20
-128.72
- 10
-201.0
- 20
-127.0
- 10
-197.0
- 20
-125.28
-  0
-LINE
-  5
-15C
-330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
-100
-AcDbLine
- 10
-264.0
- 20
-127.0
- 30
-0.0
- 11
-278.0
- 21
-127.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-15D
-330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-271.0
- 20
-128.29
- 10
-274.0
- 20
-127.0
- 10
-271.0
- 20
-125.71
-  0
-LWPOLYLINE
-  5
-15E
-330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
+PIPE_CW
 100
 AcDbPolyline
  90
@@ -4249,419 +4165,119 @@ AcDbPolyline
  70
 1
  10
-278.0
+22.0
  20
-121.0
+110.5
  10
-295.0
+38.0
  20
-121.0
+110.5
  10
-301.0
+41.0
  20
-127.0
+113.0
  10
-295.0
+38.0
  20
-133.0
+115.5
  10
-278.0
+22.0
  20
-133.0
+115.5
   0
 TEXT
+  5
+15C
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+27.956666666666667
+ 20
+112.05
+ 30
+0.0
+ 40
+1.85
+  1
+CWS
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+30.3
+ 21
+112.05
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+15D
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+22.0
+ 20
+117.8
+ 30
+0.0
+ 40
+1.8
+  1
+FROM COOLING WATER SUPPLY
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+LINE
+  5
+15E
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbLine
+ 10
+41.0
+ 20
+113.0
+ 30
+0.0
+ 11
+114.0
+ 21
+113.0
+ 31
+0.0
+  0
+LWPOLYLINE
   5
 15F
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
-100
-AcDbText
- 10
-284.0933333333333
- 20
-125.3
- 30
-0.0
- 40
-3.4
-  1
-CWR
-  7
-ISO_LETTERING
- 72
-1
- 11
-288.4
- 21
-125.3
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-160
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-258.04333333333335
- 20
-104.6
- 30
-0.0
- 40
-2.45
-  1
-COOLING WATER RETURN
-  7
-ISO_LETTERING
- 72
-2
- 11
-301.0
- 21
-104.6
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-161
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-248.0
- 20
-122.7
- 10
-264.0
- 20
-131.3
- 10
-264.0
- 20
-122.7
- 10
-248.0
- 20
-131.3
-  0
-LINE
-  5
-162
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbLine
- 10
-256.0
- 20
-127.0
- 30
-0.0
- 11
-256.0
- 21
-139.0
- 31
-0.0
-  0
-LINE
-  5
-163
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbLine
- 10
-251.0
- 20
-139.0
- 30
-0.0
- 11
-261.0
- 21
-139.0
- 31
-0.0
-  0
-ARC
-  5
-164
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-256.0
- 20
-139.0
- 30
-0.0
- 40
-5.0
-100
-AcDbArc
- 50
-0.0
- 51
-180.0
-  0
-TEXT
-  5
-165
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-245.19
- 20
-111.6
- 30
-0.0
- 40
-3.45
-  1
-TCV-102
-  7
-ISO_LETTERING
- 72
-1
- 11
-256.0
- 21
-111.6
- 31
-0.0
-100
-AcDbText
-  0
-CIRCLE
-  5
-166
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-98.0
- 20
-194.0
- 30
-0.0
- 40
-7.5
-  0
-TEXT
-  5
-167
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-95.6
- 20
-195.9
- 30
-0.0
- 40
-3.0
-  1
-TT
-  7
-ISO_LETTERING
- 72
-1
- 11
-98.0
- 21
-195.9
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-168
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-94.2
- 20
-189.4
- 30
-0.0
- 40
-3.0
-  1
-101
-  7
-ISO_LETTERING
- 72
-1
- 11
-98.0
- 21
-189.4
- 31
-0.0
-100
-AcDbText
-  0
-CIRCLE
-  5
-169
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-224.0
- 20
-178.0
- 30
-0.0
- 40
-7.5
-  0
-TEXT
-  5
-16A
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-221.6
- 20
-179.9
- 30
-0.0
- 40
-3.0
-  1
-TT
-  7
-ISO_LETTERING
- 72
-1
- 11
-224.0
- 21
-179.9
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-16B
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-220.2
- 20
-173.4
- 30
-0.0
- 40
-3.0
-  1
-102
-  7
-ISO_LETTERING
- 72
-1
- 11
-224.0
- 21
-173.4
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-16C
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
+PIPE_CW
 100
 AcDbPolyline
  90
@@ -4669,111 +4285,23 @@ AcDbPolyline
  70
 0
  10
-98.0
+66.2
  20
-186.5
+114.064
  10
-98.0
+69.0
  20
-175.0
+113.0
  10
-119.0
+66.2
  20
-175.0
-  0
-LINE
-  5
-16D
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbLine
- 10
-224.0
- 20
-170.5
- 30
-0.0
- 11
-224.0
- 21
-127.0
- 31
-0.0
-  0
-CIRCLE
-  5
-16E
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-224.0
- 20
-127.0
- 30
-0.0
- 40
-0.6
-  0
-CIRCLE
-  5
-16F
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-98.0
- 20
-232.0
- 30
-0.0
- 40
-7.5
-  0
-LINE
-  5
-170
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbLine
- 10
-90.5
- 20
-232.0
- 30
-0.0
- 11
-105.5
- 21
-232.0
- 31
-0.0
+111.936
   0
 TEXT
   5
-171
+160
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -4781,23 +4309,493 @@ LETTERING
 100
 AcDbText
  10
-94.7
+75.0
  20
-233.9
+115.5
  30
 0.0
  40
-3.0
+1.9
   1
-TIC
+CW-001
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+LINE
+  5
+161
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbLine
+ 10
+151.0
+ 20
+96.0
+ 30
+0.0
+ 11
+222.2
+ 21
+96.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+162
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+163.7
+ 20
+97.064
+ 10
+166.5
+ 20
+96.0
+ 10
+163.7
+ 20
+94.936
+  0
+TEXT
+  5
+163
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+171.0
+ 20
+98.4
+ 30
+0.0
+ 40
+1.9
+  1
+CW-002
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+LINE
+  5
+164
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbLine
+ 10
+231.8
+ 20
+96.0
+ 30
+0.0
+ 11
+255.0
+ 21
+96.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+165
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+246.2
+ 20
+97.064
+ 10
+249.0
+ 20
+96.0
+ 10
+246.2
+ 20
+94.936
+  0
+TEXT
+  5
+166
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+238.3
+ 20
+98.4
+ 30
+0.0
+ 40
+1.9
+  1
+CW-003
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+167
+330
+1190
+100
+AcDbEntity
+  8
+PIPE_CW
+100
+AcDbPolyline
+ 90
+5
+ 70
+1
+ 10
+255.0
+ 20
+93.5
+ 10
+271.0
+ 20
+93.5
+ 10
+274.0
+ 20
+96.0
+ 10
+271.0
+ 20
+98.5
+ 10
+255.0
+ 20
+98.5
+  0
+TEXT
+  5
+168
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+260.9566666666667
+ 20
+95.05
+ 30
+0.0
+ 40
+1.85
+  1
+CWR
   7
 ISO_LETTERING
  72
 1
  11
-98.0
+263.3
  21
-233.9
+95.05
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+169
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+237.88
+ 20
+88.0
+ 30
+0.0
+ 40
+1.8
+  1
+TO COOLING WATER RETURN
+  7
+ISO_LETTERING
+ 72
+2
+ 11
+274.0
+ 21
+88.0
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+16A
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+222.2
+ 20
+93.4
+ 10
+231.8
+ 20
+98.6
+ 10
+231.8
+ 20
+93.4
+ 10
+222.2
+ 20
+98.6
+  0
+LINE
+  5
+16B
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+227.0
+ 20
+96.0
+ 30
+0.0
+ 11
+227.0
+ 21
+102.2
+ 31
+0.0
+  0
+LINE
+  5
+16C
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+223.8
+ 20
+102.2
+ 30
+0.0
+ 11
+230.2
+ 21
+102.2
+ 31
+0.0
+  0
+ARC
+  5
+16D
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbCircle
+ 10
+227.0
+ 20
+102.0983870967742
+ 30
+0.0
+ 40
+3.201612903225795
+100
+AcDbArc
+ 50
+1.8187608983981614
+ 51
+178.18123910160185
+  0
+TEXT
+  5
+16E
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+220.20066666666668
+ 20
+87.8
+ 30
+0.0
+ 40
+2.17
+  1
+TCV-102
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+227.0
+ 21
+87.8
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+16F
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbCircle
+ 10
+99.0
+ 20
+129.0
+ 30
+0.0
+ 40
+4.9
+  0
+LINE
+  5
+170
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+94.1
+ 20
+129.0
+ 30
+0.0
+ 11
+103.9
+ 21
+129.0
+ 31
+0.0
+  0
+TEXT
+  5
+171
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+97.6
+ 20
+129.95
+ 30
+0.0
+ 40
+1.75
+  1
+TT
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+99.0
+ 21
+129.95
  31
 0.0
 100
@@ -4807,7 +4805,7 @@ TEXT
   5
 172
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -4815,13 +4813,13 @@ LETTERING
 100
 AcDbText
  10
-94.2
+96.78333333333333
  20
-227.4
+126.17
  30
 0.0
  40
-3.0
+1.75
   1
 101
   7
@@ -4829,9 +4827,9 @@ ISO_LETTERING
  72
 1
  11
-98.0
+99.0
  21
-227.4
+126.17
  31
 0.0
 100
@@ -4841,43 +4839,43 @@ CIRCLE
   5
 173
 330
-11A4
+1190
 100
 AcDbEntity
   8
-INSTRUMENTS
+INSTRUMENT
 100
 AcDbCircle
  10
-224.0
+187.0
  20
-232.0
+119.0
  30
 0.0
  40
-7.5
+4.9
   0
 LINE
   5
 174
 330
-11A4
+1190
 100
 AcDbEntity
   8
-INSTRUMENTS
+INSTRUMENT
 100
 AcDbLine
  10
-216.5
+182.1
  20
-232.0
+119.0
  30
 0.0
  11
-231.5
+191.9
  21
-232.0
+119.0
  31
 0.0
   0
@@ -4885,7 +4883,7 @@ TEXT
   5
 175
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -4893,23 +4891,23 @@ LETTERING
 100
 AcDbText
  10
-220.7
+185.6
  20
-233.9
+119.95
  30
 0.0
  40
-3.0
+1.75
   1
-TIC
+TT
   7
 ISO_LETTERING
  72
 1
  11
-224.0
+187.0
  21
-233.9
+119.95
  31
 0.0
 100
@@ -4919,7 +4917,7 @@ TEXT
   5
 176
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -4927,13 +4925,13 @@ LETTERING
 100
 AcDbText
  10
-220.2
+184.78333333333333
  20
-227.4
+116.17
  30
 0.0
  40
-3.0
+1.75
   1
 102
   7
@@ -4941,163 +4939,499 @@ ISO_LETTERING
  72
 1
  11
-224.0
+187.0
  21
-227.4
+116.17
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LWPOLYLINE
   5
 177
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+INSTRUMENT
 100
-AcDbText
- 10
-66.88999999999999
- 20
-246.0
- 30
-0.0
- 40
-2.55
-  1
-REACTOR TEMPERATURE CONTROL
-  7
-ISO_LETTERING
- 72
+AcDbPolyline
+ 90
+4
+ 70
 1
- 11
-98.0
- 21
-246.0
- 31
-0.0
-100
-AcDbText
+ 10
+93.9
+ 20
+148.9
+ 10
+104.1
+ 20
+148.9
+ 10
+104.1
+ 20
+159.1
+ 10
+93.9
+ 20
+159.1
   0
-TEXT
+CIRCLE
   5
 178
 330
-11A4
+1190
 100
 AcDbEntity
   8
-LETTERING
+INSTRUMENT
 100
-AcDbText
+AcDbCircle
  10
-190.85
+99.0
  20
-246.0
+154.0
  30
 0.0
  40
-2.55
-  1
-CW OUTLET TEMPERATURE CONTROL
-  7
-ISO_LETTERING
- 72
-1
- 11
-224.0
- 21
-246.0
- 31
-0.0
-100
-AcDbText
+4.9
   0
 LINE
   5
 179
 330
-11A4
+1190
 100
 AcDbEntity
   8
-SIGNALS
+INSTRUMENT
 100
 AcDbLine
  10
-98.0
+94.1
  20
-201.5
+154.0
  30
 0.0
  11
-98.0
+103.9
  21
-224.5
+154.0
  31
 0.0
   0
-LINE
+TEXT
   5
 17A
 330
-11A4
+1190
 100
 AcDbEntity
   8
-SIGNALS
+LETTERING
 100
-AcDbLine
+AcDbText
  10
-224.0
+97.075
  20
-185.5
+154.95
  30
 0.0
+ 40
+1.75
+  1
+TIC
+  7
+ISO_LETTERING
+ 72
+1
  11
-224.0
+99.0
  21
-224.5
+154.95
  31
 0.0
+100
+AcDbText
   0
-LINE
+TEXT
   5
 17B
 330
-11A4
+1190
 100
 AcDbEntity
   8
-SIGNALS
+LETTERING
 100
-AcDbLine
+AcDbText
  10
-105.5
+96.78333333333333
  20
-232.0
+151.17
  30
 0.0
+ 40
+1.75
+  1
+101
+  7
+ISO_LETTERING
+ 72
+1
  11
-216.5
+99.0
  21
-232.0
+151.17
  31
 0.0
+100
+AcDbText
   0
 LWPOLYLINE
   5
 17C
 330
-11A4
+1190
 100
 AcDbEntity
   8
-SIGNALS
+INSTRUMENT
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+181.9
+ 20
+148.9
+ 10
+192.1
+ 20
+148.9
+ 10
+192.1
+ 20
+159.1
+ 10
+181.9
+ 20
+159.1
+  0
+CIRCLE
+  5
+17D
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbCircle
+ 10
+187.0
+ 20
+154.0
+ 30
+0.0
+ 40
+4.9
+  0
+LINE
+  5
+17E
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+182.1
+ 20
+154.0
+ 30
+0.0
+ 11
+191.9
+ 21
+154.0
+ 31
+0.0
+  0
+TEXT
+  5
+17F
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+185.075
+ 20
+154.95
+ 30
+0.0
+ 40
+1.75
+  1
+TIC
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+187.0
+ 21
+154.95
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+180
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+184.78333333333333
+ 20
+151.17
+ 30
+0.0
+ 40
+1.75
+  1
+102
+  7
+ISO_LETTERING
+ 72
+1
+ 11
+187.0
+ 21
+151.17
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+181
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+103.9
+ 20
+129.0
+ 30
+0.0
+ 11
+110.0
+ 21
+129.0
+ 31
+0.0
+  0
+LINE
+  5
+182
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+110.0
+ 20
+129.0
+ 30
+0.0
+ 11
+110.0
+ 21
+124.0
+ 31
+0.0
+  0
+LINE
+  5
+183
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+110.0
+ 20
+124.0
+ 30
+0.0
+ 11
+114.0
+ 21
+124.0
+ 31
+0.0
+  0
+LINE
+  5
+184
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbLine
+ 10
+187.0
+ 20
+114.1
+ 30
+0.0
+ 11
+187.0
+ 21
+96.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+185
+330
+1190
+100
+AcDbEntity
+  8
+INSTRUMENT
+100
+AcDbCircle
+ 10
+187.0
+ 20
+96.0
+ 30
+0.0
+ 40
+0.34
+  0
+LINE
+  5
+186
+330
+1190
+100
+AcDbEntity
+  8
+SIGNAL
+100
+AcDbLine
+ 10
+99.0
+ 20
+133.9
+ 30
+0.0
+ 11
+99.0
+ 21
+148.9
+ 31
+0.0
+  0
+LINE
+  5
+187
+330
+1190
+100
+AcDbEntity
+  8
+SIGNAL
+100
+AcDbLine
+ 10
+187.0
+ 20
+123.9
+ 30
+0.0
+ 11
+187.0
+ 21
+148.9
+ 31
+0.0
+  0
+LINE
+  5
+188
+330
+1190
+100
+AcDbEntity
+  8
+SIGNAL
+100
+AcDbLine
+ 10
+104.1
+ 20
+154.0
+ 30
+0.0
+ 11
+181.9
+ 21
+154.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+189
+330
+1190
+100
+AcDbEntity
+  8
+SIGNAL
 100
 AcDbPolyline
  90
@@ -5105,35 +5439,35 @@ AcDbPolyline
  70
 0
  10
-231.5
+192.1
  20
-232.0
+154.0
  10
-275.0
+242.0
  20
-232.0
+154.0
  10
-275.0
+242.0
  20
-153.0
+115.0
  10
-256.0
+227.0
  20
-153.0
+115.0
  10
-256.0
+227.0
  20
-144.0
+105.3
   0
 LWPOLYLINE
   5
-17D
+18A
 330
-11A4
+1190
 100
 AcDbEntity
   8
-INSTRUMENTS
+INSTRUMENT
 100
 AcDbPolyline
  90
@@ -5141,27 +5475,27 @@ AcDbPolyline
  70
 0
  10
-213.1
+179.70000000000002
  20
-233.462
+154.836
  10
-216.5
+181.9
  20
-232.0
+154.0
  10
-213.1
+179.70000000000002
  20
-230.538
+153.164
   0
 LWPOLYLINE
   5
-17E
+18B
 330
-11A4
+1190
 100
 AcDbEntity
   8
-INSTRUMENTS
+INSTRUMENT
 100
 AcDbPolyline
  90
@@ -5169,23 +5503,23 @@ AcDbPolyline
  70
 0
  10
-254.7
+226.05
  20
-147.0
+107.7
  10
-256.0
+227.0
  20
-144.0
+105.3
  10
-257.3
+227.95
  20
-147.0
+107.7
   0
 TEXT
   5
-17F
+18C
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -5193,13 +5527,39 @@ LETTERING
 100
 AcDbText
  10
-103.0
+126.0
  20
-211.7
+157.0
  30
 0.0
  40
-2.5
+1.75
+  1
+CASCADE SETPOINT
+  7
+ISO_LETTERING
+100
+AcDbText
+  0
+TEXT
+  5
+18D
+330
+1190
+100
+AcDbEntity
+  8
+LETTERING
+100
+AcDbText
+ 10
+102.0
+ 20
+139.7
+ 30
+0.0
+ 40
+1.63
   1
 XMEAS(9)
   7
@@ -5209,9 +5569,9 @@ AcDbText
   0
 TEXT
   5
-180
+18E
 330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -5219,13 +5579,13 @@ LETTERING
 100
 AcDbText
  10
-229.0
+190.0
  20
-202.2
+132.8
  30
 0.0
  40
-2.5
+1.63
   1
 XMEAS(21)
   7
@@ -5235,429 +5595,9 @@ AcDbText
   0
 TEXT
   5
-181
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-143.59833333333333
- 20
-236.6
- 30
-0.0
- 40
-2.65
-  1
-REMOTE SETPOINT
-  7
-ISO_LETTERING
- 72
-1
- 11
-161.0
- 21
-236.6
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-182
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-279.0
- 20
-209.0
- 30
-0.0
- 40
-2.35
-  1
-XMV(10)
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-183
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-279.0
- 20
-203.8
- 30
-0.0
- 40
-2.35
-  1
-VALVE CMD
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
-184
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-310.0
- 20
-244.9
- 30
-0.0
- 11
-402.0
- 21
-244.9
- 31
-0.0
-  0
-TEXT
-  5
-185
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-249.0
- 30
-0.0
- 40
-3.2
-  1
-01  /  DRAWING NOTES
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-186
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-239.0
- 30
-0.0
- 40
-2.55
-  1
-1  COOLING CIRCUIT AND CASCADE SHOWN.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-187
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-233.5
- 30
-0.0
- 40
-2.55
-  1
-   REMAINING REACTOR SYSTEMS EXCLUDED.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-188
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-228.0
- 30
-0.0
- 40
-2.55
-  1
-2  PIPE SIZE AND CLASS REMAIN OPEN.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-189
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-222.5
- 30
-0.0
- 40
-2.55
-  1
-3  VALVE SIZE, Cv, TRIM AND FAIL ACTION
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-18A
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-217.0
- 30
-0.0
- 40
-2.55
-  1
-   REMAIN OPEN.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-18B
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-211.5
- 30
-0.0
- 40
-2.55
-  1
-4  UTILITY PRESSURES, COIL PRESSURE
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-18C
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-206.0
- 30
-0.0
- 40
-2.55
-  1
-   DROP AND MATERIALS REMAIN OPEN.
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
-18D
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-310.0
- 20
-189.9
- 30
-0.0
- 11
-402.0
- 21
-189.9
- 31
-0.0
-  0
-TEXT
-  5
-18E
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-194.0
- 30
-0.0
- 40
-3.2
-  1
-02  /  SYMBOL LEGEND
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
 18F
 330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
-100
-AcDbLine
- 10
-313.0
- 20
-183.0
- 30
-0.0
- 11
-336.0
- 21
-183.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-190
-330
-11A4
-100
-AcDbEntity
-  8
-COOLING_WATER
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-329.9
- 20
-184.333
- 10
-333.0
- 20
-183.0
- 10
-329.9
- 20
-181.667
-  0
-TEXT
-  5
-191
-330
-11A4
+1190
 100
 AcDbEntity
   8
@@ -5665,463 +5605,15 @@ LETTERING
 100
 AcDbText
  10
-340.0
+244.3
  20
-181.8
+130.0
  30
 0.0
  40
-2.5
+1.63
   1
-COOLING WATER / FLOW
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
-192
-330
-11A4
-100
-AcDbEntity
-  8
-SIGNALS
-100
-AcDbLine
- 10
-313.0
- 20
-173.0
- 30
-0.0
- 11
-336.0
- 21
-173.0
- 31
-0.0
-  0
-TEXT
-  5
-193
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-340.0
- 20
-171.8
- 30
-0.0
- 40
-2.5
-  1
-INSTRUMENT SIGNAL
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-CIRCLE
-  5
-194
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-324.0
- 20
-161.5
- 30
-0.0
- 40
-3.4
-  0
-TEXT
-  5
-195
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-340.0
- 20
-160.3
- 30
-0.0
- 40
-2.5
-  1
-FIELD TRANSMITTER
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-CIRCLE
-  5
-196
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbCircle
- 10
-324.0
- 20
-150.5
- 30
-0.0
- 40
-3.4
-  0
-LINE
-  5
-197
-330
-11A4
-100
-AcDbEntity
-  8
-INSTRUMENTS
-100
-AcDbLine
- 10
-320.6
- 20
-150.5
- 30
-0.0
- 11
-327.4
- 21
-150.5
- 31
-0.0
-  0
-TEXT
-  5
-198
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-340.0
- 20
-149.3
- 30
-0.0
- 40
-2.5
-  1
-CONTROLLER FUNCTION
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
-199
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-310.0
- 20
-128.9
- 30
-0.0
- 11
-402.0
- 21
-128.9
- 31
-0.0
-  0
-TEXT
-  5
-19A
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-133.0
- 30
-0.0
- 40
-3.2
-  1
-03  /  SIMULATOR POINTS
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-19B
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-123.0
- 30
-0.0
- 40
-2.4
-  1
-TT-101      XMEAS(9)  REACTOR TEMP
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-19C
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-116.0
- 30
-0.0
- 40
-2.4
-  1
-TT-102      XMEAS(21) CW OUTLET TEMP
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-19D
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-109.0
- 30
-0.0
- 40
-2.4
-  1
-TCV-102     XMV(10)   VALVE COMMAND
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-19E
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-102.0
- 30
-0.0
- 40
-2.4
-  1
-TIC-101 TO TIC-102   INTERNAL SETPOINT
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-LINE
-  5
-19F
-330
-11A4
-100
-AcDbEntity
-  8
-RULES
-100
-AcDbLine
- 10
-310.0
- 20
-79.9
- 30
-0.0
- 11
-402.0
- 21
-79.9
- 31
-0.0
-  0
-TEXT
-  5
-1A0
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-84.0
- 30
-0.0
- 40
-3.2
-  1
-04  /  TRACEABILITY
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-1A1
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-74.0
- 30
-0.0
- 40
-2.4
-  1
-TAG REGISTER     PLANT/PLANT.JSON
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-1A2
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-67.3
- 30
-0.0
- 40
-2.4
-  1
-DESIGN BASIS     REACTOR COOLING
-  7
-ISO_LETTERING
-100
-AcDbText
-  0
-TEXT
-  5
-1A3
-330
-11A4
-100
-AcDbEntity
-  8
-LETTERING
-100
-AcDbText
- 10
-311.0
- 20
-60.6
- 30
-0.0
- 40
-2.4
-  1
-SCENARIOS        NORMAL AND IDV(4)
+XMV(10)
   7
 ISO_LETTERING
 100
@@ -6135,7 +5627,7 @@ OBJECTS
   0
 DICTIONARY
   5
-11AB
+1197
 330
 0
 100
@@ -6145,45 +5637,45 @@ AcDbDictionary
   3
 ACAD_GROUP
 350
-11AC
+1198
   3
 ACAD_LAYOUT
 350
-11AD
+1199
   3
 ACAD_MLEADERSTYLE
 350
-11F9
+11E5
   3
 ACAD_MLINESTYLE
 350
-11A7
+1193
   3
 ACAD_PLOTSTYLENAME
 350
-11C3
+11AF
   3
 ACAD_TABLESTYLE
 350
-11AE
+119A
   3
 CADCRAFT_HANDSEED
 350
-11AF
+119B
   3
 CADCRAFT_MLEADERSTYLE
 350
-11B0
+119C
   3
 ACAD_SCALELIST
 350
-11B1
+119D
   0
 DICTIONARY
   5
-11AC
+1198
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6191,59 +5683,59 @@ AcDbDictionary
   3
 TEP_EQUIPMENT_REACTOR
 350
-11EE
+11DA
   3
 TEP_BOUNDARY_COOLING_WATER_SUPPLY
 350
-11EF
+11DB
   3
 TEP_STREAM_REACTOR_CW_SUPPLY
 350
-11F0
+11DC
   3
 TEP_STREAM_REACTOR_CW_OUTLET
 350
-11F1
+11DD
   3
 TEP_STREAM_REACTOR_CW_RETURN
 350
-11F2
+11DE
   3
 TEP_BOUNDARY_COOLING_WATER_RETURN
 350
-11F3
+11DF
   3
 TEP_INSTRUMENT_REACTOR_CW_VALVE
 350
-11F4
+11E0
   3
 TEP_INSTRUMENT_REACTOR_TEMPERATURE
 350
-11F5
+11E1
   3
 TEP_INSTRUMENT_REACTOR_CW_OUTLET_TEMPERATURE
 350
-11F6
+11E2
   3
 TEP_INSTRUMENT_REACTOR_TEMPERATURE_CONTROLLER
 350
-11F7
+11E3
   3
 TEP_INSTRUMENT_REACTOR_CW_OUTLET_TEMPERATURE_CONTROLLER
 350
-11F8
+11E4
   0
 GROUP
   5
-11EE
+11DA
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
@@ -6253,33 +5745,35 @@ tep.equipment.reactor | R-101
  71
 1
 340
-14D
-340
-14E
-340
-14F
-340
-150
-340
-151
-340
 152
 340
 153
 340
 154
+340
+155
+340
+156
+340
+157
+340
+158
+340
+159
+340
+15A
   0
 GROUP
   5
-11EF
+11DB
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
@@ -6289,21 +5783,23 @@ tep.boundary.cooling-water-supply | CWS
  71
 1
 340
-155
+15B
 340
-156
+15C
+340
+15D
   0
 GROUP
   5
-11F0
+11DC
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
@@ -6313,97 +5809,27 @@ tep.stream.reactor-cw-supply | Cooling water supply to the reactor cooling bundl
  71
 1
 340
-158
+15E
 340
-159
+15F
+340
+160
   0
 GROUP
   5
-11F1
+11DD
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
 tep.stream.reactor-cw-outlet | Reactor cooling bundle outlet to the valve
- 70
-0
- 71
-1
-340
-15A
-340
-15B
-  0
-GROUP
-  5
-11F2
-102
-{ACAD_REACTORS
-330
-11AC
-102
-}
-330
-11AC
-100
-AcDbGroup
-300
-tep.stream.reactor-cw-return | Cooling water downstream of the valve
- 70
-0
- 71
-1
-340
-15C
-340
-15D
-  0
-GROUP
-  5
-11F3
-102
-{ACAD_REACTORS
-330
-11AC
-102
-}
-330
-11AC
-100
-AcDbGroup
-300
-tep.boundary.cooling-water-return | CWR
- 70
-0
- 71
-1
-340
-15E
-340
-15F
-  0
-GROUP
-  5
-11F4
-102
-{ACAD_REACTORS
-330
-11AC
-102
-}
-330
-11AC
-100
-AcDbGroup
-300
-tep.instrument.reactor-cw-valve | TCV-102
  70
 0
  71
@@ -6414,78 +5840,104 @@ tep.instrument.reactor-cw-valve | TCV-102
 162
 340
 163
+  0
+GROUP
+  5
+11DE
+102
+{ACAD_REACTORS
+330
+1198
+102
+}
+330
+1198
+100
+AcDbGroup
+300
+tep.stream.reactor-cw-return | Cooling water downstream of the valve
+ 70
+0
+ 71
+1
 340
 164
 340
 165
+340
+166
   0
 GROUP
   5
-11F5
+11DF
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
-tep.instrument.reactor-temperature | TT-101
+tep.boundary.cooling-water-return | CWR
  70
 0
  71
 1
-340
-166
 340
 167
 340
 168
+340
+169
   0
 GROUP
   5
-11F6
+11E0
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
-tep.instrument.reactor-cw-outlet-temperature | TT-102
+tep.instrument.reactor-cw-valve | TCV-102
  70
 0
  71
 1
 340
-169
-340
 16A
 340
 16B
+340
+16C
+340
+16D
+340
+16E
   0
 GROUP
   5
-11F7
+11E1
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
-tep.instrument.reactor-temperature-controller | TIC-101
+tep.instrument.reactor-temperature | TT-101
  70
 0
  71
@@ -6501,19 +5953,19 @@ tep.instrument.reactor-temperature-controller | TIC-101
   0
 GROUP
   5
-11F8
+11E2
 102
 {ACAD_REACTORS
 330
-11AC
+1198
 102
 }
 330
-11AC
+1198
 100
 AcDbGroup
 300
-tep.instrument.reactor-cw-outlet-temperature-controller | TIC-102
+tep.instrument.reactor-cw-outlet-temperature | TT-102
  70
 0
  71
@@ -6527,11 +5979,71 @@ tep.instrument.reactor-cw-outlet-temperature-controller | TIC-102
 340
 176
   0
+GROUP
+  5
+11E3
+102
+{ACAD_REACTORS
+330
+1198
+102
+}
+330
+1198
+100
+AcDbGroup
+300
+tep.instrument.reactor-temperature-controller | TIC-101
+ 70
+0
+ 71
+1
+340
+177
+340
+178
+340
+179
+340
+17A
+340
+17B
+  0
+GROUP
+  5
+11E4
+102
+{ACAD_REACTORS
+330
+1198
+102
+}
+330
+1198
+100
+AcDbGroup
+300
+tep.instrument.reactor-cw-outlet-temperature-controller | TIC-102
+ 70
+0
+ 71
+1
+340
+17C
+340
+17D
+340
+17E
+340
+17F
+340
+180
+  0
 DICTIONARY
   5
-11F9
+11E5
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6539,19 +6051,19 @@ AcDbDictionary
   3
 Standard
 350
-11AA
+1196
   0
 MLEADERSTYLE
   5
-11AA
+1196
 102
 {ACAD_REACTORS
 330
-11F9
+11E5
 102
 }
 330
-11F9
+11E5
 100
 AcDbMLeaderStyle
 179
@@ -6573,7 +6085,7 @@ AcDbMLeaderStyle
  91
 -1056964608
 340
-11CB
+11B7
  92
 -2
 290
@@ -6591,7 +6103,7 @@ AcDbMLeaderStyle
 300
 
 342
-11DA
+11C6
 174
 1
 178
@@ -6643,9 +6155,9 @@ AcDbMLeaderStyle
   0
 DICTIONARY
   5
-11A7
+1193
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6653,19 +6165,19 @@ AcDbDictionary
   3
 STANDARD
 350
-11A8
+1194
   0
 MLINESTYLE
   5
-11A8
+1194
 102
 {ACAD_REACTORS
 330
-11A7
+1193
 102
 }
 330
-11A7
+1193
 100
 AcDbMlineStyle
   2
@@ -6697,9 +6209,9 @@ BYLAYER
   0
 DICTIONARY
   5
-11AE
+119A
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6707,19 +6219,19 @@ AcDbDictionary
   3
 Standard
 350
-11A9
+1195
   0
 TABLESTYLE
   5
-11A9
+1195
 102
 {ACAD_REACTORS
 330
-11AE
+119A
 102
 }
 330
-11AE
+119A
 100
 AcDbTableStyle
   3
@@ -6883,15 +6395,15 @@ Standard
   0
 ACDBDICTIONARYWDFLT
   5
-11C3
+11AF
 102
 {ACAD_REACTORS
 330
-11AB
+1197
 102
 }
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6899,53 +6411,53 @@ AcDbDictionary
   3
 Normal
 350
-11C4
+11B0
 100
 AcDbDictionaryWithDefault
 340
-11C4
+11B0
   0
 ACDBPLACEHOLDER
-  5
-11C4
-102
-{ACAD_REACTORS
-330
-11C3
-102
-}
-330
-11C3
-  0
-XRECORD
-  5
-11AF
-102
-{ACAD_REACTORS
-330
-11AB
-102
-}
-330
-11AB
-100
-AcDbXrecord
-280
-1
-  1
-1A4
-  0
-XRECORD
   5
 11B0
 102
 {ACAD_REACTORS
 330
-11AB
+11AF
 102
 }
 330
-11AB
+11AF
+  0
+XRECORD
+  5
+119B
+102
+{ACAD_REACTORS
+330
+1197
+102
+}
+330
+1197
+100
+AcDbXrecord
+280
+1
+  1
+190
+  0
+XRECORD
+  5
+119C
+102
+{ACAD_REACTORS
+330
+1197
+102
+}
+330
+1197
 100
 AcDbXrecord
 280
@@ -6955,15 +6467,15 @@ Standard
   0
 DICTIONARY
   5
-11B1
+119D
 102
 {ACAD_REACTORS
 330
-11AB
+1197
 102
 }
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -6971,83 +6483,83 @@ AcDbDictionary
   3
 S0
 350
-11B2
+119E
   3
 S1
 350
-11B3
+119F
   3
 S2
 350
-11B4
+11A0
   3
 S3
 350
-11B5
+11A1
   3
 S4
 350
-11B6
+11A2
   3
 S5
 350
-11B7
+11A3
   3
 S6
 350
-11B8
+11A4
   3
 S7
 350
-11B9
+11A5
   3
 S8
 350
-11BA
+11A6
   3
 S9
 350
-11BB
+11A7
   3
 S10
 350
-11BC
+11A8
   3
 S11
 350
-11BD
+11A9
   3
 S12
 350
-11BE
+11AA
   3
 S13
 350
-11BF
+11AB
   3
 S14
 350
-11C0
+11AC
   3
 S15
 350
-11C1
+11AD
   3
 S16
 350
-11C2
+11AE
   0
 SCALE
   5
-11B2
+119E
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7063,15 +6575,15 @@ AcDbScale
   0
 SCALE
   5
-11B3
+119F
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7087,15 +6599,15 @@ AcDbScale
   0
 SCALE
   5
-11B4
+11A0
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7111,15 +6623,15 @@ AcDbScale
   0
 SCALE
   5
-11B5
+11A1
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7135,15 +6647,15 @@ AcDbScale
   0
 SCALE
   5
-11B6
+11A2
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7159,15 +6671,15 @@ AcDbScale
   0
 SCALE
   5
-11B7
+11A3
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7183,15 +6695,15 @@ AcDbScale
   0
 SCALE
   5
-11B8
+11A4
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7207,15 +6719,15 @@ AcDbScale
   0
 SCALE
   5
-11B9
+11A5
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7231,15 +6743,15 @@ AcDbScale
   0
 SCALE
   5
-11BA
+11A6
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7255,15 +6767,15 @@ AcDbScale
   0
 SCALE
   5
-11BB
+11A7
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7279,15 +6791,15 @@ AcDbScale
   0
 SCALE
   5
-11BC
+11A8
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7303,15 +6815,15 @@ AcDbScale
   0
 SCALE
   5
-11BD
+11A9
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7327,15 +6839,15 @@ AcDbScale
   0
 SCALE
   5
-11BE
+11AA
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7351,15 +6863,15 @@ AcDbScale
   0
 SCALE
   5
-11BF
+11AB
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7375,15 +6887,15 @@ AcDbScale
   0
 SCALE
   5
-11C0
+11AC
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7399,15 +6911,15 @@ AcDbScale
   0
 SCALE
   5
-11C1
+11AD
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7423,15 +6935,15 @@ AcDbScale
   0
 SCALE
   5
-11C2
+11AE
 102
 {ACAD_REACTORS
 330
-11B1
+119D
 102
 }
 330
-11B1
+119D
 100
 AcDbScale
  70
@@ -7447,9 +6959,9 @@ AcDbScale
   0
 DICTIONARY
   5
-11AD
+1199
 330
-11AB
+1197
 100
 AcDbDictionary
 281
@@ -7457,21 +6969,21 @@ AcDbDictionary
   3
 Model
 350
-11C5
+11B1
   3
 Layout1
 350
-11C6
+11B2
   3
 Layout2
 350
-11C7
+11B3
   0
 LAYOUT
   5
-11C5
+11B1
 330
-11AD
+1199
 100
 AcDbPlotSettings
   1
@@ -7585,13 +7097,13 @@ Model
  76
 0
 330
-11A4
+1190
   0
 LAYOUT
   5
-11C6
+11B2
 330
-11AD
+1199
 100
 AcDbPlotSettings
   1
@@ -7705,13 +7217,13 @@ Layout1
  76
 0
 330
-11A5
+1191
   0
 LAYOUT
   5
-11C7
+11B3
 330
-11AD
+1199
 100
 AcDbPlotSettings
   1
@@ -7825,7 +7337,7 @@ Layout2
  76
 0
 330
-11A6
+1192
   0
 ENDSEC
   0
